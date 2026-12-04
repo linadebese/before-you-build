@@ -43,7 +43,8 @@ def figure(name, title_block, k):
     camps, summit, start = f['camps'], f['summit'], f['start']
     route = smooth([start] + camps + [summit])
     t = 9 * k  # tent half-width
-    out = [f'<svg class="route route--{name}" viewBox="0 0 {W} {H}" role="img" '
+    crop = ' preserveAspectRatio="xMidYMax slice"' if name == 'wide' else ''
+    out = [f'<svg class="route route--{name}" viewBox="0 0 {W} {H}"{crop} role="img" '
            f'aria-label="Six camps on a route up a mountain, one for each step: '
            f'{", ".join(STEPS).lower()}. The summit is marked ready to build.">']
     out.append(f'<image href="assets/mountain-{name}.png" width="{W}" height="{H}"/>')
@@ -135,7 +136,7 @@ def wheel(name, W, H, cx, cy, rin, rout, outer):
 html = open(os.path.join(HERE, 'page.template.html')).read()
 html = html.replace('<!--ROUTE_WIDE-->', figure('wide', wide_title, 1.0))
 html = html.replace('<!--ROUTE_TALL-->', figure('tall', tall_title, 1.75))
-html = html.replace('<!--WHEEL_WIDE-->', wheel('wide', 1560, 1240, 780, 640, 196, 380, True))
+html = html.replace('<!--WHEEL_WIDE-->', wheel('wide', 1560, 1060, 780, 545, 196, 380, True))
 html = html.replace('<!--WHEEL_SMALL-->', wheel('small', 760, 760, 380, 380, 182, 362, False))
 open(os.path.join(ROOT, 'index.html'), 'w').write(html)
 print('index.html', len(html) // 1024, 'KB')

@@ -40,6 +40,7 @@ a:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
   background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' seed='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)'/%3E%3C/svg%3E"); }
 .plate figure { margin: 0 auto; max-width: 1600px; position: relative; z-index: 1; }
 .route { display: block; width: 100%; height: auto; }
+.route--wide { height: min(56.25vw, 900px, max(100svh, 50vw)); }  /* never taller than the screen; the crop takes empty sky from the top */
 .route--tall { display: none; }
 @media (max-width: 1040px) { .route--wide { display: none; } .route--tall { display: block; max-width: 620px; margin: 0 auto; } }
 
@@ -80,7 +81,7 @@ a:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
 main { max-width: 1120px; margin: 0 auto; padding: 0 clamp(20px, 5vw, 56px) 96px; }
 section { padding-top: clamp(64px, 9vw, 120px); }
 h2 { font-weight: 300; font-size: clamp(40px, 6vw, 72px); line-height: 1.02; letter-spacing: -0.03em; color: var(--sky); margin: 0 0 20px; text-wrap: balance; }
-.story { font-size: clamp(23px, 2.5vw, 31px); line-height: 1.34; letter-spacing: -0.005em; max-width: 27em; margin: 0 0 .7em; }
+.story { font-size: clamp(20px, 1.9vw, 25px); line-height: 1.4; letter-spacing: -0.005em; max-width: 30em; margin: 0 0 .7em; }
 .why { padding-top: clamp(56px, 8vw, 104px); }
 .lead { font-size: clamp(20px, 2.2vw, 24px); max-width: 34em; margin: 0; }
 p { max-width: 36em; }
@@ -119,9 +120,9 @@ p { max-width: 36em; }
 
 
 
-.big { font-weight: 300; font-size: clamp(38px, 5.6vw, 76px); line-height: 1.03; letter-spacing: -0.03em; color: var(--sky); max-width: 15em; margin: 0 0 .5em; text-wrap: balance; }
+.big { font-weight: 300; font-size: clamp(36px, 4.6vw, 62px); line-height: 1.03; letter-spacing: -0.03em; color: var(--sky); max-width: 15em; margin: 0 0 .5em; text-wrap: balance; }
 .wheelbox { margin: 0; position: relative; }
-.wheel { display: block; width: 100%; height: auto; max-width: 1240px; margin: 0 auto; }
+.wheel { display: block; width: 100%; height: auto; max-width: clamp(960px, calc((100svh - 32px) * 1.47), 1240px); margin: 0 auto; }
 .wheel--small { display: none; max-width: 560px; }
 .gets { display: none; list-style: none; margin: 28px 0 0; padding: 0; border-top: 1px solid var(--night); counter-reset: g; }
 .gets li { counter-increment: g; padding: 13px 0 13px 40px; border-bottom: 1px solid var(--rule); position: relative; font-size: 19px; line-height: 1.35; }
@@ -158,7 +159,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 <header class="plate">
   <h1 class="vh">Before you build: the foundation in six steps</h1>
   <figure>
-<svg class="route route--wide" viewBox="0 0 1600 900" role="img" aria-label="Six camps on a route up a mountain, one for each step: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning, brand identity. The summit is marked ready to build.">
+<svg class="route route--wide" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMax slice" role="img" aria-label="Six camps on a route up a mountain, one for each step: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning, brand identity. The summit is marked ready to build.">
 <image href="assets/mountain-wide.png" width="1600" height="900"/>
 <image class="glow" href="assets/glow-wide.png" width="1600" height="900"/>
 <text class="ttl" x="112" y="232">Before</text><text class="ttl" x="112" y="350">you build</text>
@@ -216,54 +217,54 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 
 <section id="wheel">
   <figure class="wheelbox">
-<svg class="wheel wheel--wide" viewBox="0 0 1560 1240" role="img" aria-label="A wheel. In the middle: you come in with an idea. Around it, six steps: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning, brand identity. Outside, what each one leaves you with: the job; your real alternatives; your customers' own words; your competitors; your positioning; your name, voice and look.">
+<svg class="wheel wheel--wide" viewBox="0 0 1560 1060" role="img" aria-label="A wheel. In the middle: you come in with an idea. Around it, six steps: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning, brand identity. Outside, what each one leaves you with: the job; your real alternatives; your customers' own words; your competitors; your positioning; your name, voice and look.">
 <defs>
-<path id="wide-arc0" d="M624.7 335.3 A342 342 0 0 1 935.3 335.3"/>
-<path id="wide-arc1" d="M966.3 353.2 A342 342 0 0 1 1121.5 622.1"/>
-<path id="wide-arc2" d="M974.4 939.4 A357 357 0 0 0 1136.5 658.7"/>
-<path id="wide-arc3" d="M617.9 958.1 A357 357 0 0 0 942.1 958.1"/>
-<path id="wide-arc4" d="M423.5 658.7 A357 357 0 0 0 585.6 939.4"/>
-<path id="wide-arc5" d="M438.5 622.1 A342 342 0 0 1 593.7 353.2"/>
+<path id="wide-arc0" d="M624.7 240.3 A342 342 0 0 1 935.3 240.3"/>
+<path id="wide-arc1" d="M966.3 258.2 A342 342 0 0 1 1121.5 527.1"/>
+<path id="wide-arc2" d="M974.4 844.4 A357 357 0 0 0 1136.5 563.7"/>
+<path id="wide-arc3" d="M617.9 863.1 A357 357 0 0 0 942.1 863.1"/>
+<path id="wide-arc4" d="M423.5 563.7 A357 357 0 0 0 585.6 844.4"/>
+<path id="wide-arc5" d="M438.5 527.1 A342 342 0 0 1 593.7 258.2"/>
 </defs>
-<path fill="#16255F" d="M599.3 305.7 A380 380 0 0 1 960.7 305.7 L873.2 467.6 A196 196 0 0 0 686.8 467.6 Z"/>
-<text class="w-num" x="780.0" y="377.0">1</text>
+<path fill="#16255F" d="M599.3 210.7 A380 380 0 0 1 960.7 210.7 L873.2 372.6 A196 196 0 0 0 686.8 372.6 Z"/>
+<text class="w-num" x="780.0" y="282.0">1</text>
 <text class="w-lab"><textPath href="#wide-arc0" startOffset="50%">JOBS TO BE DONE</textPath></text>
-<path fill="#1C3283" d="M979.1 316.3 A380 380 0 0 1 1159.9 629.4 L975.9 634.5 A196 196 0 0 0 882.7 473.1 Z"/>
-<text class="w-num" x="1007.8" y="508.5">2</text>
+<path fill="#1C3283" d="M979.1 221.3 A380 380 0 0 1 1159.9 534.4 L975.9 539.5 A196 196 0 0 0 882.7 378.1 Z"/>
+<text class="w-num" x="1007.8" y="413.5">2</text>
 <text class="w-lab"><textPath href="#wide-arc1" startOffset="50%">COMPETITIVE ALTERNATIVES</textPath></text>
-<path fill="#233C9B" d="M1159.9 650.6 A380 380 0 0 1 979.1 963.7 L882.7 806.9 A196 196 0 0 0 975.9 645.5 Z"/>
-<text class="w-num" x="1007.8" y="771.5">3</text>
+<path fill="#233C9B" d="M1159.9 555.6 A380 380 0 0 1 979.1 868.7 L882.7 711.9 A196 196 0 0 0 975.9 550.5 Z"/>
+<text class="w-num" x="1007.8" y="676.5">3</text>
 <text class="w-lab"><textPath href="#wide-arc2" startOffset="50%">VOICE OF THE CUSTOMER</textPath></text>
-<path fill="#2B44A4" d="M960.7 974.3 A380 380 0 0 1 599.3 974.3 L686.8 812.4 A196 196 0 0 0 873.2 812.4 Z"/>
-<text class="w-num" x="780.0" y="903.0">4</text>
+<path fill="#2B44A4" d="M960.7 879.3 A380 380 0 0 1 599.3 879.3 L686.8 717.4 A196 196 0 0 0 873.2 717.4 Z"/>
+<text class="w-num" x="780.0" y="808.0">4</text>
 <text class="w-lab"><textPath href="#wide-arc3" startOffset="50%">COMPETITOR ANALYSIS</textPath></text>
-<path fill="#3A55B5" d="M580.9 963.7 A380 380 0 0 1 400.1 650.6 L584.1 645.5 A196 196 0 0 0 677.3 806.9 Z"/>
-<text class="w-num" x="552.2" y="771.5">5</text>
+<path fill="#3A55B5" d="M580.9 868.7 A380 380 0 0 1 400.1 555.6 L584.1 550.5 A196 196 0 0 0 677.3 711.9 Z"/>
+<text class="w-num" x="552.2" y="676.5">5</text>
 <text class="w-lab"><textPath href="#wide-arc4" startOffset="50%">POSITIONING</textPath></text>
-<path fill="#4A65C4" d="M400.1 629.4 A380 380 0 0 1 580.9 316.3 L677.3 473.1 A196 196 0 0 0 584.1 634.5 Z"/>
-<text class="w-num" x="552.2" y="508.5">6</text>
+<path fill="#4A65C4" d="M400.1 534.4 A380 380 0 0 1 580.9 221.3 L677.3 378.1 A196 196 0 0 0 584.1 539.5 Z"/>
+<text class="w-num" x="552.2" y="413.5">6</text>
 <text class="w-lab"><textPath href="#wide-arc5" startOffset="50%">BRAND IDENTITY</textPath></text>
-<text class="w-in" x="780" y="606">YOU COME IN WITH</text>
-<text class="w-idea" x="780" y="674">an idea</text>
-<text class="w-out" x="780" y="128">AND YOU LEAVE WITH</text>
-<line class="w-lead" x1="780.0" y1="250.0" x2="780.0" y2="226.0"/>
-<text class="w-get" text-anchor="middle" x="780.0" y="182.0">The job</text>
-<text class="w-sub" text-anchor="middle" x="780.0" y="212.0">and a first cut of who it's for, your ICP</text>
-<line class="w-lead" x1="1117.7" y1="445.0" x2="1138.5" y2="433.0"/>
-<text class="w-get" text-anchor="start" x="1150.7" y="428.0">Your real alternatives</text>
-<text class="w-sub" text-anchor="start" x="1150.7" y="458.0">including doing nothing</text>
-<line class="w-lead" x1="1117.7" y1="835.0" x2="1138.5" y2="847.0"/>
-<text class="w-get" text-anchor="start" x="1150.7" y="856.0">Your customers' own words</text>
-<text class="w-sub" text-anchor="start" x="1150.7" y="886.0">real quotes, counted by person</text>
-<line class="w-lead" x1="780.0" y1="1030.0" x2="780.0" y2="1054.0"/>
-<text class="w-get" text-anchor="middle" x="780.0" y="1094.0">Your competitors</text>
-<text class="w-sub" text-anchor="middle" x="780.0" y="1124.0">and the gap they leave</text>
-<line class="w-lead" x1="442.3" y1="835.0" x2="421.5" y2="847.0"/>
-<text class="w-get" text-anchor="end" x="409.3" y="856.0">Your positioning</text>
-<text class="w-sub" text-anchor="end" x="409.3" y="886.0">your category, and who you are against</text>
-<line class="w-lead" x1="442.3" y1="445.0" x2="421.5" y2="433.0"/>
-<text class="w-get" text-anchor="end" x="409.3" y="428.0">Your name, voice and look</text>
-<text class="w-sub" text-anchor="end" x="409.3" y="458.0">ready for an AI to build from</text>
+<text class="w-in" x="780" y="511">YOU COME IN WITH</text>
+<text class="w-idea" x="780" y="579">an idea</text>
+<text class="w-out" x="780" y="33">AND YOU LEAVE WITH</text>
+<line class="w-lead" x1="780.0" y1="155.0" x2="780.0" y2="131.0"/>
+<text class="w-get" text-anchor="middle" x="780.0" y="87.0">The job</text>
+<text class="w-sub" text-anchor="middle" x="780.0" y="117.0">and a first cut of who it's for, your ICP</text>
+<line class="w-lead" x1="1117.7" y1="350.0" x2="1138.5" y2="338.0"/>
+<text class="w-get" text-anchor="start" x="1150.7" y="333.0">Your real alternatives</text>
+<text class="w-sub" text-anchor="start" x="1150.7" y="363.0">including doing nothing</text>
+<line class="w-lead" x1="1117.7" y1="740.0" x2="1138.5" y2="752.0"/>
+<text class="w-get" text-anchor="start" x="1150.7" y="761.0">Your customers' own words</text>
+<text class="w-sub" text-anchor="start" x="1150.7" y="791.0">real quotes, counted by person</text>
+<line class="w-lead" x1="780.0" y1="935.0" x2="780.0" y2="959.0"/>
+<text class="w-get" text-anchor="middle" x="780.0" y="999.0">Your competitors</text>
+<text class="w-sub" text-anchor="middle" x="780.0" y="1029.0">and the gap they leave</text>
+<line class="w-lead" x1="442.3" y1="740.0" x2="421.5" y2="752.0"/>
+<text class="w-get" text-anchor="end" x="409.3" y="761.0">Your positioning</text>
+<text class="w-sub" text-anchor="end" x="409.3" y="791.0">your category, and who you are against</text>
+<line class="w-lead" x1="442.3" y1="350.0" x2="421.5" y2="338.0"/>
+<text class="w-get" text-anchor="end" x="409.3" y="333.0">Your name, voice and look</text>
+<text class="w-sub" text-anchor="end" x="409.3" y="363.0">ready for an AI to build from</text>
 </svg>
 <svg class="wheel wheel--small" viewBox="0 0 760 760" role="img" aria-label="A wheel. In the middle: you come in with an idea. Around it, six steps: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning, brand identity. Outside, what each one leaves you with: the job; your real alternatives; your customers' own words; your competitors; your positioning; your name, voice and look.">
 <defs>
