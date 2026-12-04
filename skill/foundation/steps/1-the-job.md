@@ -33,7 +33,7 @@ Play the job back as one sentence: "Help me [do what] so I can [get what]." Offe
 
 ## A real answer
 
-Wireside, an events product: "When I live in a city and I'm into many things, help me find out about what's on that fits me, without having to go looking, so I actually go." Who has it was written honestly beside it: the founder's story, and no second voice yet.
+Wireside, an events product. The team drafted the job from the founder's own story as: "When I live in a city and I'm into many things, help me find out about what's on that fits me, without having to go looking, so I actually go." That sentence is a draft, marked Proposed, and was never her own words. Who has it was written honestly beside it: the founder's story, and no second voice yet.
 
 ## Write
 
