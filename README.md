@@ -1,5 +1,7 @@
 # Before You Build
 
+**[See the page](https://linadebese.github.io/before-you-build/)**
+
 Build for everybody and you end up building for nobody.
 
 Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors and your positioning, on one page.
