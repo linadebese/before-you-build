@@ -71,7 +71,7 @@ The planned times are a plan. Tell the person so, and record the real times in t
 The logbook is the memory. It lives at `foundation/LOGBOOK.md` in the product's folder.
 
 - **Every session starts by reading it** and telling the person, in three lines: what is decided, what is open, how many minutes are left.
-- **Update it after every decision**, not at the end of the session. People stop without warning.
+- **Update it after every answer you record, before you send your next message.** People stop without warning, and a logbook that is one answer behind is wrong.
 - A step is one of: `Not started`, `Open` (list the questions left), `Decided` (with the date), or `Set aside` (with their reason, in their words).
 - **A step that is set aside comes back.** Offer it again at the start of every later session, in one line. It leaves the list only when they decide it, or say it does not apply and why.
 - If they stop mid-question, write the question into the logbook as the first one to ask next time.
@@ -87,6 +87,8 @@ foundation/answers.md          their answers, step by step, close to their words
 foundation/research/words.md   step 3: exact quotes you collected, with source and date
 foundation/research/rivals.md  step 4: one card per rival
 foundation/ONE-PAGE.md         the summit: the page they build from (from templates/ONE-PAGE.md)
+foundation/OPEN.md             what is still open, each with a name and a date
+CLAUDE.md (project root)       a short block that makes every future AI session read the page first
 ```
 
 ## If you were sent here by a link
@@ -127,6 +129,34 @@ Then write, at the top of each research file, three things you found that surpri
 When all six steps are decided or honestly marked open:
 
 1. Write `foundation/ONE-PAGE.md` from the template. Every line carries its evidence: who said it, or where you found it, and how many people it rests on.
-2. Read the page back to them, line by line. Ask one question: "What on this page would you not bet on yet?" Add the answer under "Still open".
-3. Turn every open line into a task with a name and a date.
-4. Close the logbook: date, total minutes used against the 90 planned, and one line on what took longest and why.
+2. Read the page back to them in short pieces. Ask one question: "What on this page would you not bet on yet?" Add the answer under "Not sure yet".
+3. Write `foundation/OPEN.md`: every open line as a task, with who finds out and by when. Ask them for the name and the date. Do not fill those in yourself.
+4. Plug the page into the project (next section).
+5. Close the logbook: date, total minutes used against the 90 planned, and one line on what took longest and why.
+
+## Plug it into the project
+
+A page nobody reads changes nothing. Before you finish, make the page the first thing any future AI session on this project reads.
+
+1. Look for `CLAUDE.md` in the project's root. If it exists, add the block below at the top and leave the rest untouched. If it does not exist, create it with only this block. If the project uses another instructions file for its AI tools (for example `AGENTS.md`), add the same block there.
+2. Fill the block from the page. Use their words. Keep it under 15 lines. Where the page says "not known yet", the block says so too.
+
+```
+## Foundation: read this before building anything
+
+Read `foundation/ONE-PAGE.md` first. If a request goes against it, say so before you build.
+
+- Who it is for:
+- What they are trying to do:
+- What it is up against today:
+- People should see it as:
+- Do not claim yet:            (until: the number that would make it true)
+- Use their words:             / avoid:
+- It should feel like:         (inspirations are ideas to learn from, never to copy)
+- Still open: `foundation/OPEN.md`
+- Look at this page again when: (a new market, a new kind of customer, or a date they give you)
+```
+
+3. Tell the person in one line what you did and where, because you changed a file their tools read: "I've put a short note in CLAUDE.md so every AI session on this project reads your page first." Then ask your last question: "When should we look at this page again?" Write the answer into the block and the logbook.
+
+What they now have: the page, a list of what is still open, and a project that reads the page before it builds.

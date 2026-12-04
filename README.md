@@ -27,6 +27,8 @@ An AI interviews you, and you answer by talking. There are three sittings of abo
 
 You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.
 
+When you finish, it plugs the page into your project, so every AI session that builds for you reads it first.
+
 ## Start
 
 There is nothing to install. Open Claude Code in your product's folder, and say:
