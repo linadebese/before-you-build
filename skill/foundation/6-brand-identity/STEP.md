@@ -1,6 +1,6 @@
 # Step 6. Brand identity
 
-**Planned:** 30 minutes, in sitting 4, after your homework. **They pick.** The plain question is "What should it feel like?", and it covers three things: the name, the voice and the look.
+**Planned:** 30 minutes, in session 4, after your homework. **They pick.** The plain question is "What should it feel like?", and it covers three things: the name, the voice and the look.
 
 **Why.** Without a written name, voice and look, an AI builder slides to the safest, most average version, and the product comes out looking like every other AI build. This step makes the smallest brand that does the job, as numbers and rules a builder cannot drift from.
 
@@ -8,7 +8,7 @@
 - **Only the name is a one-way door.** It is hard to change once people use it to find you. Everything else is a first version with a date to look again, so keep it small and move fast.
 - **Inspiration is an idea you learn from, never a copy.** When another product does something well, name the idea behind it, build your own version, and credit the source. Never reproduce another product's artwork, wording, layout, name or code, and do not help the person do it. If they say "make it look like X", ask what it is about X that works, and build their own answer to that.
 
-## Before the sitting (your homework)
+## Before the session (your homework)
 
 1. **Names.** From steps 1 to 5, write 10 to 15 candidates, mostly suggestive (they hint at the benefit without stating it). Knock them out with free public searches: both app stores, domains, social handles, a web search of the name with the category noun, and the free trademark registers where they will sell. Keep three, each with what you found and a one-line reason. Write them into `foundation/brand/name.md`, marked Proposed, with this line: "This search is a lead. It is not legal clearance."
 2. **References.** Look at live products, not galleries: the rivals from step 4 for the habits of the category, and five to ten products from other fields. For each, note the exact part that works, the idea behind it, and what you can measure (type size, spacing, colour count).

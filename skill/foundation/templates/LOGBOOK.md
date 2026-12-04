@@ -2,7 +2,7 @@
 
 Product: 
 Started: 
-Planned: two hours, four sittings
+Planned: two hours, four sessions
 
 | # | Step | Where it stands | Planned | Used | Notes |
 |---|---|---|---|---|---|
@@ -23,13 +23,13 @@ Planned: two hours, four sittings
 
 
 ## Homework
-- [ ] Collect people's own words (before sitting 2)
-- [ ] Look at about ten products like this one (before sitting 2)
-- [ ] Draft two versions of the position (before sitting 3)
-- [ ] Shortlist names and prepare two or three looks (before sitting 4)
+- [ ] Collect people's own words (before session 2)
+- [ ] Look at about ten products like this one (before session 2)
+- [ ] Draft two versions of the position (before session 3)
+- [ ] Shortlist names and prepare two or three looks (before session 4)
 
 ## Sessions
-| Sitting | Date | Started | Ended | Minutes | Steps covered |
+| Session | Date | Started | Ended | Minutes | Steps covered |
 |---|---|---|---|---|---|
 | 1 | | | | | |
 | 2 | | | | | |

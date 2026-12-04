@@ -42,7 +42,7 @@ Positioning decides what people will think the product is when they first meet i
 
 **What it is.** Geoffrey Moore's positioning statement forces one answer per slot: for a target customer who has a need, the product is a category that gives a key benefit; unlike the main alternative, it has a primary difference. Lina's own version keeps the bones and adds the two parts that do most of the work: for a person in a situation, the product is the category that does the one thing, because of a structural reason, which means we will not do something. The "because" must be a fact about how the product is built. The "will not" is the cost of the choice; a position that costs nothing has chosen nothing. Harry Dry adds that a position is a space you own in someone's mind, reached by being first, being only, or being against.
 
-**With only an idea.** Write two different versions before the sitting, from the earlier answers, and let the founder pick one or tear both up. One version gets nodded through.
+**With only an idea.** Write two different versions before the session, from the earlier answers, and let the founder pick one or tear both up. One version gets nodded through.
 
 **The check.** Fill each slot on its own first. If a slot needs an "and", nothing has been chosen. "Unlike" must name a real alternative from step 2, never a category such as "legacy tools". Would a competitor fill in "unlike" the same way? Read it aloud: if it could sit on any homepage, the inputs are too vague.
 

@@ -2,7 +2,7 @@
 
 Step 3 collects what people say about the problem when nobody is selling them anything. It comes after the job and the alternatives because by then you know whose words to look for and which habits they might be complaining about. It comes before the competitor scan because the gap you find in step 4 only counts if someone in step 3 asked for it.
 
-Claude does the reading between sittings and the founder reacts to it, so most of this file says how to read: where, what to search, how to tag and count, and what an AI must never do.
+Claude does the reading between sessions and the founder reacts to it, so most of this file says how to read: where, what to search, how to tag and count, and what an AI must never do.
 
 ## 1. The buyer language harvest
 

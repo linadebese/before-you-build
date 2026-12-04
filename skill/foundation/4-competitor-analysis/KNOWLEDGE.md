@@ -2,7 +2,7 @@
 
 Step 4 answers "Which companies already do this?" and ends in one sentence about the gap, with the evidence for it. It comes after the alternatives, because most of what people do instead is not a company at all, and after their words, because a gap only matters if someone asked for it. It comes before positioning, which needs to know what every rival already claims.
 
-Claude does the scan between sittings; this file says how.
+Claude does the scan between sessions; this file says how.
 
 ## 1. Pick about ten, in three groups, and map who else is around
 

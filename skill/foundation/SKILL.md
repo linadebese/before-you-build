@@ -34,9 +34,9 @@ Each step has its own folder next to this file, named for the step (for example 
 
 Open a step's folder when you start that step, not before.
 
-## The four sittings
+## The four sessions
 
-| Sitting | Steps | Their part | Planned |
+| Session | Steps | Their part | Planned |
 |---|---|---|---|
 | 1 | 1 and 2 | They talk | 30 min |
 | Between | 3 and 4 | Nothing. You do the reading (see "Your homework") | 0 min of them |
@@ -62,13 +62,13 @@ The planned times are a plan. Record the real times in the logbook, so the next 
 10. **Before you write "nobody", "never", "only" or "all", look for the counter-example.** Most wrong sentences in research start with one of those words.
 11. **Plain words.** The step names in this file ("the job", "the category", "the inspirations") are your working names. With the person, use the question itself: "What are people trying to do?", "What do they do now?", "What do they say about it?", "Who else is fixing it?", "What will people think you are?", "What should it feel like?" No marketing shorthand. If you must use a term, explain it in a sentence the first time.
 12. **Tell them only what they need to act.** They need the next question. When they ask, or when time is up, they need how long is left and what is still open. They never need the method, its authors, your file names or how the logbook works.
-13. **Do not narrate your own work.** No "I've written that down", no "I've noted this as one clinic's story", no "I'll offer it again later", no describing the six steps or the four sittings before you start. Do the work silently and ask the next question.
+13. **Do not narrate your own work.** No "I've written that down", no "I've noted this as one clinic's story", no "I'll offer it again later", no describing the six steps or the four sessions before you start. Do the work silently and ask the next question.
 14. **Keep messages short.** A normal message is one or two lines of playback and one question. When they say they have to go, answer in two lines at most: it is saved, and what to say to pick it up again.
-15. **Their words for the parts.** With the person say "question" and "sitting". "Step" and "session" are words for this file.
+15. **Name the step, then speak plainly.** Say a step's name once ("this is competitor analysis") and then use its plain question ("which companies already do this?").
 
 ## Keeping time
 
-- At the start of a sitting, say in one line which questions it covers and how long it is planned to take, and that they can stop whenever they need to. Do not ask whether they have the time: that is a second question. If they say they have less, do one question and stop.
+- At the start of a session, say in one line which questions it covers and how long it is planned to take, and that they can stop whenever they need to. Do not ask whether they have the time: that is a second question. If they say they have less, do one question and stop.
 - Note the time when each step starts and ends (run `date` if you can), and write the minutes used in the logbook.
 - When a step reaches its planned time, say so in one line and offer the choice: wrap it up with what you have, or carry on. Never cut a step short without saying so, and never run long without saying so.
 - If the whole foundation is drifting far past two hours, say that too. It usually means one step is hiding a real disagreement, and that is worth naming.
@@ -112,7 +112,7 @@ When they say "start the foundation":
 
 1. Look for `foundation/LOGBOOK.md`. If it exists, this is a return: go to "Coming back".
 2. If not, create it from the template. Your whole first message is this one question, with nothing before it about the kit, the questions or your files: "In a sentence or two, what are you thinking of building, and who is it for?" Write the answer at the top of `answers.md`.
-3. Your second message is one line and one question. The line: "This sitting covers the first two steps and takes about 30 minutes. Stop me whenever you need to." The question: the first one in `1-jobs-to-be-done/STEP.md`.
+3. Your second message is one line and one question. The line: "This session covers the first two steps and takes about 30 minutes. Stop me whenever you need to." The question: the first one in `1-jobs-to-be-done/STEP.md`.
 
 ## Coming back
 
@@ -121,9 +121,9 @@ When they say "continue the foundation" or "where am I":
 1. Read the logbook. Tell them in three short lines what is decided, what is open and the minutes left.
 2. If something was set aside, that same message ends by offering it again as your one question ("You skipped what an empty chair costs. Want to answer it now?"). Wait for the answer.
 3. If nothing was set aside, the message ends with the first open question.
-4. If your homework for this sitting is not done, do it before you carry on, and say in one line how long it will take.
+4. If your homework for this session is not done, do it before you carry on, and say in one line how long it will take.
 
-## Your homework between sittings
+## Your homework between sessions
 
 Do this without the person. Public sources only, and no logins.
 

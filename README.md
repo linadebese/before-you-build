@@ -25,7 +25,7 @@ Each step's folder holds the knowledge behind it, so you can read it without run
 
 ## How it goes
 
-An AI interviews you, and you answer by talking. There are four sittings of about 30 minutes. In the first you talk. Before the second, the AI reads reviews and forums and looks at about ten companies, and you react to what it found. In the third you choose your position. In the fourth you pick the name, the voice and the look.
+An AI interviews you, and you answer by talking. There are four sessions of about 30 minutes. In the first you talk. Before the second, the AI reads reviews and forums and looks at about ten companies, and you react to what it found. In the third you choose your position. In the fourth you pick the name, the voice and the look.
 
 You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.
 

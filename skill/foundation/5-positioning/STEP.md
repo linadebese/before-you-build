@@ -1,6 +1,6 @@
 # Step 5. Positioning: the frame, the enemy and the promise
 
-**Planned:** 30 minutes, in sitting 3. **They choose and sharpen.** Before the sitting you drafted two versions of the position from steps 1 to 4, marked Proposed, each run through the four checks under "Suggest". Read `KNOWLEDGE.md` first.
+**Planned:** 30 minutes, in session 3. **They choose and sharpen.** Before the session you drafted two versions of the position from steps 1 to 4, marked Proposed, each run through the four checks under "Suggest". Read `KNOWLEDGE.md` first.
 
 **Why.** People put a product in a box the moment they see it. The box sets what they compare it with, what they expect it to do and what they think it should cost. The position is a choice, and every part of it can be checked: the box, what it stands against, the one sentence, and a promise the product can keep this week.
 
