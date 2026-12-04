@@ -46,8 +46,6 @@ The skill is a set of instructions the AI follows to interview you. It asks one 
 | 5 | Positioning and category | Al Ries and Jack Trout, *Positioning*, 1981. April Dunford. Lochhead, Ramadan and Maney, *Play Bigger*, 2016 |
 | 6 | Named inspirations | Brand practice, and Anshu Chimala in Lenny's Newsletter, 2026 |
 
-It was worked out on one product, Wireside, an app that emails you when an event in your city fits your taste, and the examples were checked against that project's records. No other team has run it yet, so the 90 minutes is a plan.
-
 ## In this repository
 
 - `index.html` is the page with the pictures and the six questions.
