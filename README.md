@@ -1,63 +1,50 @@
 # Before You Build
 
-The foundation before you build a product: six decisions, three sessions of talking with an AI interviewer, one page at the end.
+Talk your product idea through with an AI before you build it. It asks six questions over about 90 minutes, and you leave with one page to build from.
 
-![Six camps on a route up a mountain, one for each step: the job, the alternatives, their words, the rivals, the category, the references. The summit is marked ready to build.](assets/before-you-build-1080x1350.png)
+![A route up a mountain with six camps, one for each question, and a flag at the top marked ready to build.](assets/before-you-build-1080x1350.png)
 
-## What it is
+## Why
 
-Most products get built first and looked at later. This is the looking, done first.
+Thirteen days into building Wireside, which emails you when an event in your city fits your taste, I asked my AI team for our list of competitors, and there wasn't one. We had screens and a name by then. "I think we're building this product backwards," I told them.
 
-It has two halves:
+The looking took a day and mostly agreed with me, but it also showed that the promise I was making held up in one city out of four. So now the looking comes first, and it happens as a conversation.
 
-1. **For you: [the visual](index.html).** The six steps on one page, with why each one matters, what you decide and a real answer from a real product.
-2. **For your AI: [the skill](skill/foundation/SKILL.md).** It runs the six steps as an interview. It asks one question at a time, you answer by talking, and it suggests and pushes back. Between sessions it does the reading.
+## The six questions
 
-| # | Step | The question | You decide |
-|---|---|---|---|
-| 1 | The job | What is this person trying to get done? | The job you are hired for, and the jobs you refuse |
-| 2 | The alternatives | If your product did not exist, what would they do? | What you will be compared to first |
-| 3 | Their words | How do they describe the problem themselves? | How many people your evidence comes from |
-| 4 | The rivals | Who already serves this, and what do their users complain about? | Where the gap is |
-| 5 | The category | Which box will people put you in? | Next to X, and where you want to be |
-| 6 | The references | Who sets the bar for how it should feel? | Five to eight references, one thing from each |
+1. What are people trying to do?
+2. What do they do now?
+3. What do they say about it?
+4. Who else is fixing it?
+5. What will people think you are?
+6. What should it feel like?
 
-## How long it takes
+## How it goes
 
-Three sessions of about 30 minutes, so 90 minutes of your time. These are planned times. No team has timed them yet, and the skill records the real minutes so the plan can be corrected.
+Three sittings of about 30 minutes. In the first you talk. Then the AI goes off and reads reviews, forums and about ten products like yours. In the second you react to what it found. In the third you decide, and it finishes your page.
 
-## Nothing gets dropped
-
-The skill keeps a logbook in your product's folder (`foundation/LOGBOOK.md`). It reads it at the start of every session and tells you what is decided, what is open and how many minutes are left. A step you set aside is offered again every session until you decide it or say why it does not apply.
+You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.
 
 ## Start
 
-1. Copy the `skill/foundation` folder into your Claude skills folder (`~/.claude/skills/`).
-2. Open your product's folder in Claude Code. An empty folder is fine.
-3. Say: `start the foundation`.
+It runs in Claude Code.
 
-To come back later, say `continue the foundation` or `where am I`.
+1. Copy the folder `skill/foundation` into `~/.claude/skills`.
+2. Open your product's folder in Claude Code. An empty one is fine.
+3. Say `start the foundation`.
 
-## What you end with
+To pick it up again later, say `continue the foundation`.
 
-`foundation/ONE-PAGE.md`: one page, in your own words. Every line is a decision, and every decision says what evidence it rests on and how many people that evidence comes from.
+## In this repository
 
-## What is in this repository
-
-```
-index.html                 the visual (open it in a browser)
-assets/                    the mountain images and the shareable 1080 x 1350 picture
-skill/foundation/          the interview skill
-  SKILL.md                 how the interviewer works, the sessions, the logbook rules
-  steps/                   one file per step: the questions, what to push back on, a real answer
-  templates/               the logbook and the one page
-tools/                     the scripts that build the visual
-```
+- `index.html` is the page with the picture and the six questions. Open it in a browser.
+- `skill/foundation/` is what the AI follows: how to interview, one file per question, and the two templates it fills in.
+- `tools/` builds the picture.
 
 ## Credits
 
-The methods are borrowed and credited: jobs to be done (Clayton Christensen), competitive alternatives and category (April Dunford), switch interviews and the four forces (Bob Moesta), create a category or play in one (Lochhead, Ramadan and Maney). The worked answers come from Wireside, a product built between 27 October and 1 December 2026.
+The questions lean on Clayton Christensen (what people are trying to do), April Dunford (what they do now, and what people will think you are), Bob Moesta (what they say about it), and Lochhead, Ramadan and Maney (whether to invent a category). The 90 minutes is a plan that nobody has timed yet.
 
-The mountain is Nanda Devi and Nanda Devi East, seen from the south, drawn from open elevation data.
+The mountain is Nanda Devi, drawn from open elevation data.
 
-Made by Lina Debese.
+Lina Debese

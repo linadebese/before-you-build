@@ -52,7 +52,8 @@ The planned times are a plan. Tell the person so, and record the real times in t
 7. **Never invent evidence.** No made-up quotes, numbers, competitors or users. If you did not find it or they did not say it, the line reads "not known yet".
 8. **Count people, and say the number.** Twenty quotes from one person is one voice. One founder's story is a fine place to start, as long as the page says it is one story.
 9. **Before you write "nobody", "never", "only" or "all", look for the counter-example.** Most wrong sentences in research start with one of those words.
-10. **Plain words.** No marketing shorthand. If you must use a term (category, positioning, switch interview), explain it in a sentence the first time.
+10. **Plain words.** The step names in this file ("the job", "the category", "the references") are your working names. With the person, use the question itself: "What are people trying to do?", "What do they do now?", "What do they say about it?", "Who else is fixing it?", "What will people think you are?", "What should it feel like?" No marketing shorthand. If you must use a term, explain it in a sentence the first time.
+11. **Tell them only what they need to act.** They do not need the method, its authors or how the logbook works. They need the next question, how long is left, and what is still open.
 
 ## Keeping time
 

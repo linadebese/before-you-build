@@ -4,14 +4,14 @@ Product:
 Started: 
 Planned: 90 minutes, three sessions
 
-| # | Step | Where it stands | Planned | Used | Notes |
+| # | Question | Where it stands | Planned | Used | Notes |
 |---|---|---|---|---|---|
-| 1 | The job | Not started | 15 | 0 | |
-| 2 | The alternatives | Not started | 15 | 0 | |
-| 3 | Their words | Not started | 15 | 0 | |
-| 4 | The rivals | Not started | 15 | 0 | |
-| 5 | The category | Not started | 15 | 0 | |
-| 6 | The references | Not started | 15 | 0 | |
+| 1 | What are people trying to do? | Not started | 15 | 0 | |
+| 2 | What do they do now? | Not started | 15 | 0 | |
+| 3 | What do they say about it? | Not started | 15 | 0 | |
+| 4 | Who else is fixing it? | Not started | 15 | 0 | |
+| 5 | What will people think you are? | Not started | 15 | 0 | |
+| 6 | What should it feel like? | Not started | 15 | 0 | |
 | | Total | | 90 | 0 | |
 
 "Where it stands" is one of: Not started. Open (questions left: ...). Decided (date). Set aside (reason, in their words).
@@ -23,9 +23,9 @@ Planned: 90 minutes, three sessions
 
 
 ## Homework
-- [ ] Their words: collect quotes (before session 2)
-- [ ] The rivals: scan about ten products (before session 2)
-- [ ] The category: draft the lines (before session 3)
+- [ ] Collect people's own words (before session 2)
+- [ ] Look at about ten products like this one (before session 2)
+- [ ] Draft the page (before session 3)
 
 ## Sessions
 | Session | Date | Started | Ended | Minutes | Steps covered |

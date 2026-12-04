@@ -8,7 +8,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 C = json.load(open(os.path.join(ROOT, 'assets', 'coords.json')))
 
-STEPS = ['The job', 'The alternatives', 'Their words', 'The rivals', 'The category', 'The references']
+STEPS = ['What they want', 'What they do now', 'What they say', 'Who else is there', "How you'll be seen", 'How it should feel']
 SIDE = ['R', 'R', 'L', 'L', 'L', 'L']  # which side of the camp the label sits on
 
 PEAK = ('M1.2 10.6 Q4.4 9.9 5.7 7.3 Q7.3 3.5 8.5 2.2 Q8.9 1.8 9.3 2.4 Q10.3 4.1 11.2 5.7 '
@@ -44,7 +44,7 @@ def figure(name, title_block, k):
     route = smooth([start] + camps + [summit])
     t = 9 * k  # tent half-width
     out = [f'<svg class="route route--{name}" viewBox="0 0 {W} {H}" role="img" '
-           f'aria-label="Six camps on a route up a mountain, one for each step of the foundation: '
+           f'aria-label="Six camps on a route up a mountain, one for each question: '
            f'{", ".join(STEPS).lower()}. The summit is marked ready to build.">']
     out.append(f'<image href="assets/mountain-{name}.png" width="{W}" height="{H}"/>')
     out.append(f'<image class="glow" href="assets/glow-{name}.png" width="{W}" height="{H}"/>')
@@ -64,16 +64,17 @@ def figure(name, title_block, k):
     sx, sy = summit
     out.append(f'<path class="flag" d="M{sx:.1f} {sy:.1f} v{-30 * k:.0f} l{17 * k:.0f} {6 * k:.0f} l{-17 * k:.0f} {6 * k:.0f}"/>')
     out.append(f'<text class="top" x="{sx + 24 * k:.1f}" y="{sy - 26 * k:.1f}"><tspan class="nm">READY TO BUILD</tspan></text>')
-    out.append(f'<text class="top top--s" x="{sx + 24 * k:.1f}" y="{sy - 26 * k + 22 * k:.1f}">one page of decisions</text>')
     out.append(mark(W * 0.075 if name == 'wide' else 108, H - (44 if name == 'wide' else 70), 1.25 if name == 'wide' else 1.9))
     out.append('</svg>')
     return '\n'.join(out)
 
 
-wide_title = ('<text class="sub" x="120" y="118">Six decisions to make before the first screen.</text>'
-              '<text class="ttl" x="112" y="246">Before</text><text class="ttl" x="112" y="364">you build</text>')
-tall_title = ('<text class="ttl" x="100" y="262">Before</text><text class="ttl" x="100" y="398">you build</text>'
-              '<text class="sub" x="108" y="470">Six decisions to make before the first screen.</text>')
+SAY = ['Talk your idea through with an AI first.', 'It asks six questions over about 90 minutes,',
+       'and you leave with one page to build from.']
+wide_title = ('<text class="ttl" x="112" y="205">Before</text><text class="ttl" x="112" y="300">you build</text>'
+              + ''.join(f'<text class="say" x="120" y="{358 + 32 * i}">{s}</text>' for i, s in enumerate(SAY)))
+tall_title = ('<text class="ttl" x="100" y="216">Before</text><text class="ttl" x="100" y="336">you build</text>'
+              + ''.join(f'<text class="say" x="108" y="{402 + 36 * i}">{s}</text>' for i, s in enumerate(SAY)))
 
 html = open(os.path.join(HERE, 'page.template.html')).read()
 html = html.replace('<!--ROUTE_WIDE-->', figure('wide', wide_title, 1.0))
