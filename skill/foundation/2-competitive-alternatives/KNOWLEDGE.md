@@ -22,13 +22,13 @@ This step lists what the person does today when the job from step 1 comes up, ra
 
 **The check.** If choosing nothing has no real consequence, say so. A problem that costs nothing to live with will be hard to sell against.
 
-**The mistake.** Skipping the anxiety force. The source notes on Moesta say the fear of switching is often where the useful message is.
+**The mistake.** Skipping the anxiety force. The source notes on Moesta say most messaging leans on the pull and ignores the anxiety.
 
 **Credit.** Peterson, Riesterer, Smith and Geoffrion, *The Three Value Conversations* (McGraw Hill, 2015), written for business sales. Bob Moesta and Greg Engle, *Demand-Side Sales 101* (Lioncrest, 2020). Zach Messler, "Clarity Rules", PMM Jam seminar (no year in the source notes).
 
 ## 3. Habit slots: what already fills the moment
 
-**What it is.** Wendy Wood's research on habit describes a habit as automatic, cued by context (a time, a place, a mood, a prior action) and kept alive by a reward that arrives every time. The source notes draw the lesson for new consumer products: they compete for habit slots. A new product can break an existing habit, which is very hard and usually needs a life change such as a move, a new job or a baby. It can find a slot nobody has filled, such as the commute or the lunch break. Or it can replace an adjacent habit by becoming the new answer to the same cue. A line in the same notes puts it sharply: a new game is up against bedtime scrolling, more than against other games.
+**What it is.** Wendy Wood's research on habit describes a habit as automatic, cued by context (a time, a place, a mood, a prior action) and kept alive by a reward that arrives every time. The source notes draw the lesson for new consumer products: they compete for habit slots. A new product can break an existing habit, which is very hard and usually needs a life change such as a move, a new job or a baby. It can find a slot nobody has filled, such as the commute or the lunch break. Or it can replace an adjacent habit by becoming the new answer to the same cue. The same notes add: a new game is up against bedtime scrolling, more than against other games.
 
 **With only an idea.** Ask when in the day the job comes up and what fills that moment now. For that habit, name the cue, how often it repeats and what reward it gives.
 

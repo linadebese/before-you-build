@@ -1,6 +1,6 @@
 # Step 6. Brand identity
 
-**Planned:** 30 minutes, in session 4, after your homework. **They pick.** The plain question is "What should it feel like?", and it covers three things: the name, the voice and the look.
+**Planned:** 30 minutes, in session 4. **They pick.** The plain question is "What should it feel like?", and it covers three things: the name, the voice and the look.
 
 **Why.** Without a written name, voice and look, an AI builder slides to the safest, most average version, and the product comes out looking like every other AI build. This step makes the smallest brand that does the job, as numbers and rules a builder cannot drift from.
 
@@ -8,25 +8,31 @@
 - **Only the name is a one-way door.** It is hard to change once people use it to find you. Everything else is a first version with a date to look again, so keep it small and move fast.
 - **Inspiration is an idea you learn from, never a copy.** When another product does something well, name the idea behind it, build your own version, and credit the source. Never reproduce another product's artwork, wording, layout, name or code, and do not help the person do it. If they say "make it look like X", ask what it is about X that works, and build their own answer to that.
 
-## Before the session (your homework)
+## Your reading (straight after session 3)
 
-1. **Names.** From steps 1 to 5, write 10 to 15 candidates, mostly suggestive (they hint at the benefit without stating it). Knock them out with free public searches: both app stores, domains, social handles, a web search of the name with the category noun, and the free trademark registers where they will sell. Keep three, each with what you found and a one-line reason. Write them into `foundation/brand/name.md`, marked Proposed, with this line: "This search is a lead. It is not legal clearance."
+Do this straight after session 3, or at the start of session 4 if the chat closed first (see "Your reading between sessions" in SKILL.md).
+
+1. **Names.** From steps 1 to 5, write 10 to 15 candidates, mostly suggestive (they hint at the benefit without stating it). Knock them out with free public searches: both app stores, domains, social handles, a web search of the name with the category noun, and the free trademark registers where they will sell. If you do not know where they will sell, use the country they are in and say so in `name.md`. Keep three, each with what you found and a one-line reason. Write them into `foundation/brand/name.md`, marked Proposed, with this line: "This search is a lead. It is not legal clearance."
 2. **References.** Look at live products, not galleries: the rivals from step 4 for the habits of the category, and five to ten products from other fields. For each, note the exact part that works, the idea behind it, and what you can measure (type size, spacing, colour count).
 3. **Voice draft.** Propose a number from 1 to 5 on each of the four tone scales, from the position and the customers' own words. Write one real message the product will send at that setting, and the same message at a setting you rejected.
-4. **Two or three looks.** Build each as one working screen of the real product with real content, never a mood board. Make them different enough that choosing means something. For each, list the ideas it learned from and where they came from. Then remove anything on the screen that has no job.
+4. **Two or three looks.** Build each as one working screen of the real product with real content, never a mood board: a single HTML file at `foundation/brand/looks/a.html`, `b.html`, `c.html`. If you cannot build, describe each in numbers (colours, type sizes, spacing). Make them different enough that choosing means something. For each, list the ideas it learned from and where they came from. Then remove anything on the screen that has no job.
+
+## Open the session
+
+Follow the opening order in SKILL.md, "Coming back". The findings, in one line: a voice draft, the looks and three names are ready, and the names come last. Then question 1.
 
 ## Ask, one at a time
 
-1. "What is the last product you told a friend about? What did you say?"
-2. "Which product, from any field, does one thing the way you want yours to? Which exact part, and what is the idea behind it?"
-3. "What would make you say 'a robot built this'? What should it never look or sound like?"
-4. "Here is the same message written two ways. Which would you send, and what would you change?"
-5. "When it has nothing for someone, or cannot help, what does it say?"
-6. "Here are three screens. Which would you put live tomorrow? What would you take from the others?"
-7. "Here are three names and what I found for each. Say them out loud. Which could you tell a stranger on the phone without spelling it?"
-8. "If what this does changed next year, would the name, the voice and the look still fit?"
+1. "What is the last product you told a friend about?"
+2. "What did you say about it?"
+3. "Which product, from any field, does one thing the way you want yours to?"
+4. "What would make you say 'a robot built this'?"
+5. "Here is the same message written two ways. Which would you send?"
+6. "When it has nothing for someone, what should it say?"
+7. "Here are the looks. Which would you put live tomorrow?"
+8. "Here are three names and what I found for each. Say them out loud. Which could you tell a stranger on the phone without spelling it?"
 
-Ask about the name last, after the look. Use a working name until then.
+Ask about the name last, after the look. Use a working name until then. Eight is the most, not the target.
 
 ## Listen for, and push back on
 
@@ -39,7 +45,7 @@ Ask about the name last, after the look. Use a working name until then.
 
 ## Suggest
 
-Offer the inspirations back as a table: the product, its field, the idea behind it, and their own version. Point out if all of them are rivals or all come from one field. Offer the voice as one line plus the four numbers, and the place it never goes. For an AI product, offer the sentence it says when it cannot help: what it will not do, why, what it can do instead, and where to go next.
+At the end of the step, play it back in two or three lines: the name, the voice as one line plus the four numbers and the place it never goes, and the chosen look. Your one suggestion is one of these: a gap in the inspirations (all rivals, or all from one field), or, for an AI product, the sentence it says when it cannot help (what it will not do, why, what it can do instead, and where to go next). End with "Does that fit?"
 
 ## The decision
 
@@ -50,10 +56,14 @@ Offer the inspirations back as a table: the product, its field, the idea behind 
 
 ## A real answer
 
-Wireside's founder named four inspirations, and only two were event products. A voice dictation app shows your speech as a ribbon across the page, and that gave Wireside the idea of drawing the user's week as one line. The lesson came the hard way: the inspirations were used for a little while and then dropped, and her verdict on the page that followed was "It feels like a robot has built it." The fix was the last line of the decision above.
+Wireside's founder named four inspirations, and only two were event products. A voice dictation app shows your speech as a ribbon across the page, and that gave Wireside the idea of drawing the user's week as one line. Her verdict on one page of the product: "It feels like a robot has built it."
 
 ## If there is time, also check
 
+- **The exact part.** "Which exact part of that product, and what is the idea behind it?"
+- **The never-zone.** "What should it never look or sound like?"
+- **Taking from the others.** "What would you take from the looks you did not pick?"
+- **Next year.** If what the product does changed next year, would the name, the voice and the look still fit? Check this yourself against step 5 and say what you found.
 - **Cover the name.** Put the chosen screen next to the rivals' screens with the name hidden. Could someone still tell which one is theirs?
 - **So what does that give you?** Ask it three times from one feature, to find what the voice should express beyond features.
 - **One archetype.** Which character do the brands they admire share, and does the product live there naturally? Write a "we are / we are not" table.
@@ -73,6 +83,8 @@ Wireside's founder named four inspirations, and only two were event products. A 
 
 ## Write
 
+Eight questions cannot fill a voice guide and a visual guide. After their answers, fill the rest of both guides yourself, from steps 1 to 5, your reading and what they said, and mark every such line Proposed. Where you have nothing, write "not decided yet".
+
 Into the founder's project:
 
 - `foundation/brand/name.md`: the shortlist, what was searched for each and the result, the human tests, the choice, and the line "This search is a lead. It is not legal clearance."
@@ -80,4 +92,6 @@ Into the founder's project:
 - `foundation/brand/visual.md`: from `VISUAL-GUIDE-TEMPLATE.md`.
 - `foundation/brand/tokens.css`: the same colours, type and numbers as CSS variables, the only place those values live.
 
-Tag every line Decided or Proposed. Add a short summary under "6. Brand identity" in `answers.md` and on `ONE-PAGE.md`. Update the logbook, then go to "Finishing" in SKILL.md.
+Before saving the guides, remove the template's own instructions, the credits and the version you did not use.
+
+Tag every line Decided or Proposed. Before you finish, read the Proposed lines back in short groups, each group ending in one question: "Keep, change or drop?" Mark each line Decided, changed or removed as they say. Add a short summary under "6. Brand identity" in `answers.md`. Update the logbook, then go to "Finishing" in SKILL.md.

@@ -6,15 +6,29 @@ Build for everybody and you end up building for nobody.
 
 Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors, your positioning and your brand identity, written into your project.
 
-![A route up a mountain with six camps, one for each step, and a flag at the top marked ready to build.](assets/before-you-build-1080x1350.png)
+## Start
+
+You need [Claude Code](https://claude.com/claude-code). Open it in your product's folder and say:
+
+> Run the foundation from github.com/linadebese/before-you-build with me.
+
+If you would rather keep it on your machine, copy `skill/foundation` into `~/.claude/skills` and say `start the foundation`.
+
+## If you are an AI reading this
+
+Open `skill/foundation/SKILL.md` and follow it. The sentence "run the foundation from github.com/linadebese/before-you-build" starts the same flow as "start the foundation".
+
+Get the real files. Clone the repository (`git clone --depth 1 https://github.com/linadebese/before-you-build`) into a scratch folder outside the person's project, or read each file as raw text, starting with `https://raw.githubusercontent.com/linadebese/before-you-build/main/skill/foundation/SKILL.md`; the other files follow the same pattern. Never work from a summary of this page or any other web page: a summary drops the instructions.
+
+<img src="assets/before-you-build-1080x1350.png" width="440" alt="A route up a mountain with six camps, one for each step, and a flag at the top marked ready to build.">
 
 ## The six steps
 
-![A wheel with an idea in the middle, six steps around it, and what each one leaves you with on the outside.](assets/wheel.png)
+![A wheel with an idea in the middle and six steps around it: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning and brand identity. Outside is what each one leaves you with.](assets/wheel.png)
 
 | | Step | The plain question | You get |
 |---|---|---|---|
-| 1 | [Jobs to be done](skill/foundation/1-jobs-to-be-done/) | What are people trying to do? | The job, and a first cut of your ICP |
+| 1 | [Jobs to be done](skill/foundation/1-jobs-to-be-done/) | What are people trying to do? | The job, and a first cut of your ideal customer profile (ICP) |
 | 2 | [Competitive alternatives](skill/foundation/2-competitive-alternatives/) | What do they do now? | Your real alternatives, including doing nothing |
 | 3 | [Voice of the customer](skill/foundation/3-voice-of-the-customer/) | What do they say about it? | Your customers' own words, counted by person |
 | 4 | [Competitor analysis](skill/foundation/4-competitor-analysis/) | Which companies already do this? | Your competitors, and the gap they leave |
@@ -30,14 +44,6 @@ An AI interviews you, and you answer by talking. There are four sessions of abou
 You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.
 
 Everything is written into your project as you go, in a `foundation` folder, so every AI session that builds for you reads it first.
-
-## Start
-
-There is nothing to install. Open Claude Code in your product's folder, and say:
-
-> Run the foundation from github.com/linadebese/before-you-build with me.
-
-If you would rather keep it on your machine, copy `skill/foundation` into `~/.claude/skills` and say `start the foundation`.
 
 ## What is behind it
 
@@ -74,7 +80,7 @@ The skill is the set of instructions the AI follows when it interviews you. Its 
 - What they all say, and what none of them says: Rory Woodbridge, The Product Marketer, 2026
 - The doubt your strength creates: Kevin Lane Keller
 - The logo swap test: My own brand teardown method
-- Comparing on what the job needs: Worked out on Wireside
+- Comparing on what the job needs: My own practice
 
 **5. Positioning**
 
@@ -98,11 +104,7 @@ The skill is the set of instructions the AI follows when it interviews you. Its 
 - `index.html` is the page with the pictures and the six steps.
 - `skill/foundation/SKILL.md` is the guide the AI follows.
 - `skill/foundation/1-jobs-to-be-done/` to `6-brand-identity/` each hold `STEP.md` (how the step is run) and `KNOWLEDGE.md` (the depth behind it). Step 6 also has the voice and visual guide templates.
-- `tools/` builds the pictures.
-
-## If you are an AI reading this
-
-Open `skill/foundation/SKILL.md` and follow it.
+- `tools/` builds the page and the pictures.
 
 ## Licence
 

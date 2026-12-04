@@ -4,7 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Before You Build</title>
-<meta name="description" content="The foundation before you build a product: six decisions, three sessions of talking with an AI interviewer, one page at the end.">
+<meta name="description" content="The foundation before you build a product: six steps, four sessions of about 30 minutes talking with an AI interviewer, and your answers written into your project.">
+<meta property="og:title" content="Before You Build">
+<meta property="og:description" content="The foundation before you build a product: six steps, four sessions of about 30 minutes talking with an AI interviewer, and your answers written into your project.">
+<meta property="og:image" content="https://linadebese.github.io/before-you-build/assets/og.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,400&display=swap" rel="stylesheet">
@@ -36,7 +41,7 @@ a:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
 .plate figure { margin: 0 auto; max-width: 1600px; position: relative; z-index: 1; }
 .route { display: block; width: 100%; height: auto; }
 .route--tall { display: none; }
-@media (max-width: 860px) { .route--wide { display: none; } .route--tall { display: block; } }
+@media (max-width: 1040px) { .route--wide { display: none; } .route--tall { display: block; max-width: 620px; margin: 0 auto; } }
 
 .route text { fill: var(--snow); }
 .ttl { font-family: var(--serif); font-weight: 300; font-size: 124px; letter-spacing: -0.03em; }
@@ -54,7 +59,7 @@ a:focus-visible { outline: 2px solid var(--sky); outline-offset: 3px; }
 .mark g { stroke: var(--glow); }
 .route--tall .ttl { font-size: 140px; }
 .route--tall .num { font-size: 66px; }
-.route--tall .nm { font-size: 28px; letter-spacing: .14em; }
+.route--tall .nm { font-size: 26px; letter-spacing: .1em; }
 .route--tall .lab, .route--tall .top { stroke-width: 8px; }
 .route--tall .tent { stroke-width: 2.5; }
 .route--tall .route__case { stroke-width: 11; }
@@ -103,8 +108,8 @@ p { max-width: 36em; }
 .leg--you .tag { color: var(--kicker); }
 .leg--ai { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); color: var(--stone); align-content: center; font-style: italic; }
 .leg__t { font-weight: 300; font-size: 64px; line-height: .9; letter-spacing: -0.04em; }
-.leg__t small { font-family: var(--caps); font-weight: 500; font-size: 11.5px; letter-spacing: .18em; margin-left: 6px; }
-.leg h3 { font-weight: 400; font-size: 22px; line-height: 1.15; margin: 0; }
+.leg__t small { font-family: var(--caps); font-weight: 500; font-size: 13px; letter-spacing: .12em; margin-left: 7px; text-transform: uppercase; }
+.leg h3 { font-weight: 400; font-size: 22px; line-height: 1.15; margin: 0; min-height: 2.3em; }
 .sum { margin-top: 26px; font-size: 21px; }
 @media (max-width: 900px) {
   .run { grid-template-columns: 1fr; }
@@ -122,7 +127,7 @@ p { max-width: 36em; }
 .gets li { counter-increment: g; padding: 13px 0 13px 40px; border-bottom: 1px solid var(--rule); position: relative; font-size: 19px; line-height: 1.35; }
 .gets li::before { content: counter(g); position: absolute; left: 2px; top: 6px; font-weight: 300; font-size: 30px; color: var(--sky); }
 .gets b { font-weight: 400; color: var(--sky); }
-@media (max-width: 860px) { .wheel--wide { display: none; } .wheel--small { display: block; } .gets { display: block; } }
+@media (max-width: 1040px) { #wheel { margin: 0; } .wheel--wide { display: none; } .wheel--small { display: block; } .gets { display: block; } }
 .w-num { font-family: var(--serif); font-weight: 300; font-size: 92px; fill: var(--snow); text-anchor: middle; dominant-baseline: central; }
 .w-lab { font-family: var(--caps); font-weight: 500; font-size: 16.5px; letter-spacing: .11em; fill: var(--snow); text-anchor: middle; }
 .w-in, .w-out { font-family: var(--caps); font-weight: 500; font-size: 14px; letter-spacing: .18em; fill: var(--stone); text-anchor: middle; }
@@ -193,7 +198,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
         <p class="step__why">Look for the task behind the feature they ask for.</p>
       </div>
       <div class="step__side">
-        <p><span class="tag">You get</span>The job, and a first cut of your ICP</p>
+        <p><span class="tag">You get</span>The job, and a first cut of your ideal customer profile (ICP)</p>
         <p><span class="tag">Example</span>Find what's on in my city that fits me, without having to go looking.</p>
       </div>
     </article>
@@ -262,32 +267,28 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 
 <section id="sessions">
   <h2>How it goes</h2>
-  <p class="lead">An AI interviews you. You answer by talking.</p>
+  <p class="lead">An AI interviews you and you answer by talking, over four sessions of about 30 minutes.</p>
 
   <div class="run">
     <div class="leg leg--you">
-      <span class="tag">First session</span>
-      <div class="leg__t">30<small>MIN</small></div>
-      <h3>You talk</h3>
+      <h3>Session 1, you talk</h3>
+      <div class="leg__t">30<small>min</small></div>
       <p>Steps 1 and 2. It asks one question at a time and pushes back when you are vague.</p>
     </div>
     <div class="leg leg--you">
-      <span class="tag">Second session</span>
-      <div class="leg__t">30<small>MIN</small></div>
-      <h3>You react</h3>
+      <h3>Session 2, you react</h3>
+      <div class="leg__t">30<small>min</small></div>
       <p>Steps 3 and 4. Before this one it reads reviews and forums and looks at about ten companies, then shows you what it found.</p>
     </div>
     <div class="leg leg--you">
-      <span class="tag">Third session</span>
-      <div class="leg__t">30<small>MIN</small></div>
-      <h3>You choose</h3>
-      <p>Step 5. It brings two versions of your position, and you pick one and sharpen it.</p>
+      <h3>Session 3, you choose your position</h3>
+      <div class="leg__t">30<small>min</small></div>
+      <p>Step 5. It brings two versions of your position, and you choose one and sharpen it.</p>
     </div>
     <div class="leg leg--you">
-      <span class="tag">Fourth session</span>
-      <div class="leg__t">30<small>MIN</small></div>
-      <h3>You pick</h3>
-      <p>Step 6. It brings a shortlist of names and two or three looks, and you pick the name, the voice and the look.</p>
+      <h3>Session 4, you pick the name and the look</h3>
+      <div class="leg__t">30<small>min</small></div>
+      <p>Step 6. It brings a shortlist of names and two or three looks, and you decide.</p>
     </div>
   </div>
   <p class="sum">You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.</p>
@@ -322,7 +323,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
           <li><span class="m">The cost of doing nothing</span><span class="src">Peterson, Riesterer, Smith and Geoffrion, <i>The Three Value Conversations</i>, 2015</span></li>
           <li><span class="m">Their last 24 hours</span><span class="src">Gary Dietz, PMM Jam</span></li>
           <li><span class="m">What the patched-together version costs</span><span class="src">Jason Oakley, Productive PMM, 2026</span></li>
-          <li><span class="m">"I could do this myself with an AI"</span><span class="src">Kyle Poyar, Growth Unhinged, 2026</span></li>
+          <li><span class="m">Doing it yourself with an AI</span><span class="src">Kyle Poyar, Growth Unhinged, 2026</span></li>
         </ul>
       </div>
     </div>
@@ -347,7 +348,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
           <li><span class="m">What they all say, and what none of them says</span><span class="src">Rory Woodbridge, The Product Marketer, 2026</span></li>
           <li><span class="m">The doubt your strength creates</span><span class="src">Kevin Lane Keller</span></li>
           <li><span class="m">The logo swap test</span><span class="src">My own brand teardown method</span></li>
-          <li><span class="m">Comparing on what the job needs</span><span class="src">Worked out on Wireside</span></li>
+          <li><span class="m">Comparing on what the job needs</span><span class="src">My own practice</span></li>
         </ul>
       </div>
     </div>
@@ -383,14 +384,15 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 
 <section id="start">
   <h2>Start</h2>
-  <p class="lead">There is nothing to install. Open Claude Code in your product's folder, and say:</p>
+  <p class="lead">You need <a href="https://claude.com/claude-code">Claude Code</a>. Open it in your product's folder and say:</p>
   <p class="paste">Run the foundation from github.com/linadebese/before-you-build with me.</p>
+  <p class="sum">Everything is on <a href="https://github.com/linadebese/before-you-build">GitHub</a>, free to read and reuse.</p>
 </section>
 
 </main>
 
 <footer>
-  <p>Lina Debese. The mountain is Nanda Devi. Free to reuse with credit, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; the name mark and the mountain artwork are not included.</p>
+  <p>Lina Debese. The mountain is Nanda Devi. Free to reuse with credit, under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>; my logo and the mountain artwork are not included.</p>
 </footer>
 
 </body>

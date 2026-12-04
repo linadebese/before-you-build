@@ -6,51 +6,24 @@ Version ___, [date]. Owner: [name]. Next review: [date].
 
 Tag every line **Decided** (the founder's call) or **Proposed** (a draft). A Proposed line is a direction until the founder approves it.
 
-**The voice in one line:** [who is speaking, what it does for the reader, and how it talks to them]
+Where a line the founder already wrote and a rule below disagree, the founder's line stands. The rules are for every line written from now on.
 
-**What it is not:** [two or three things it never does or never sounds like]
-
-**Your own lines win.** Where a line the founder wrote and a rule below disagree, the founder's line stands. The rules are for every new line.
+Use numbers and written refusals wherever you can. "Casual 4 of 5, never 5" can be checked. "Friendly and warm" cannot.
 
 ---
 
-## Part 0. What your own lines teach
+## 1. Who is speaking, and to whom
 
-The best evidence for a voice is the lines the founder already wrote or said: in the pitch, in a message to a friend, in answers to the earlier steps. Each rule below should trace back to one of them.
+- **The speaker:** [the product, a named character, the founder, or "we"], writing in the [first / third] person.
+- **The reader:** [who reads most of what this product writes, and what they were doing a minute before they arrived]
+- **What the speaker does for them:** [one plain sentence]
+- **Does it pretend to be a person?** [never / it is the founder in their own name / other]
+- **Where the founder speaks instead:** [the surfaces that carry the founder's own name, if any]
+- **How much character it has:** [none / a named feature / a character with a name]. For a product built on AI, stop at the level your worst likely mistake can survive. When a friendly character gets someone's booking wrong, people feel let down by it; when a plain tool does the same, they call it a bug.
 
-| Your line, as you wrote it | What it shows | The rule it gives |
-|---|---|---|
-| | | |
-| | | |
-| | | |
+## 2. Four tone numbers, and the places it never goes
 
-## Part 1. Who is speaking
-
-- **The speaker:** [the product, a character, the founder, or "we"] in the [first / third] person.
-- **Its job, said plainly:** [what it does for the reader]
-- **Is it a person?** [It never pretends to be a person / It is the founder in their own name / ...]
-- **Who speaks where:** [which surfaces the product speaks on, and which ones the founder speaks on in their own name]
-- **How far the personality goes:** [no name / a named feature / a character]. For an AI product, go only as far as the worst realistic failure allows: a character that is confidently wrong about someone's money reads as a betrayal.
-
-## Part 2. The pillars
-
-Three to five, ranked. When two collide, the higher one wins. Mark each **hold** (never turns down) or **lean** (turns up or down by surface). At least one holds everywhere.
-
-| Pillar | What it means | A real line that shows it | Don't |
-|---|---|---|---|
-| 1. | | | |
-| 2. | | | |
-| 3. | | | |
-
-Order when they conflict: 1 ___ 2 ___ 3 ___
-
-> **Example (Wireside, one pillar):** "Specific (hold). The thing, the place, the day, the time, the price as the listing shows it. A joke never bends a fact." Don't: "An unmissable evening of amazing live music!"
-
-**Where personality switches off:** [money, prices, personal data, legal text, errors that cost someone something, security, account closure, other]
-
-## Part 3. Tone, as four numbers
-
-Default position on each scale, 1 to 5, with a one-line reason. Then the positions it never takes.
+Tone is four separate scales. Give the default on each, from 1 to 5, and one line on why. Then the settings it never uses, which matter more than the default.
 
 ```
 Formal          1 -- 2 -- 3 -- 4 -- 5   Casual        Default: ___  Never: ___
@@ -59,148 +32,147 @@ Respectful      1 -- 2 -- 3 -- 4 -- 5   Irreverent    Default: ___  Never: ___
 Matter-of-fact  1 -- 2 -- 3 -- 4 -- 5   Enthusiastic  Default: ___  Never: ___
 ```
 
-Reasons: ______________________________________________
+Why these defaults: ______________________________________________
 
-The same message, twice:
-- At the chosen setting: "______________________________"
-- At a rejected setting: "______________________________"
+**Where the numbers move.** Fill only the places the first version will have. Write the number that changes and leave the rest blank.
 
-## Part 4. Do and don't
-
-Each with its reason, and a real line where you have one.
-
-**Do**
-- ______________________ because ______________________
-- ______________________ because ______________________
-- ______________________ because ______________________
-
-**Don't**
-- ______________________ because ______________________
-- ______________________ because ______________________
-- ______________________ because ______________________
-
-## Part 5. Words
-
-- **What we call things:** the user ______ the thing it does ______ the product or character ______
-- **Use:** ______________________________________________
-- **Avoid:** ____________________________________________ (with the reason for each that is not obvious)
-- **Decided once:** ______________________________________ (words people argue about: customer or member, app or service, "we" or the product's name)
-
-## Part 6. Tone by surface
-
-One pillar stays fixed; the others are dials. Fill only the surfaces the product will have in its first version.
-
-| Surface | Pillar 1 | Pillar 2 | Pillar 3 | One rule, and one real line |
+| Place | Formal to casual | Serious to funny | Respectful to irreverent | Matter-of-fact to enthusiastic |
 |---|---|---|---|---|
-| First page or homepage | | | | |
-| Sign-up and onboarding | | | | |
-| Product screens and labels | | | | |
+| First page | | | | |
+| Sign-up | | | | |
+| Screens and labels | | | | |
 | Errors | | | | |
-| Emails or notifications | | | | |
-| Replies to feedback | | | | |
-| Legal and privacy pages | | | | |
+| Emails and notifications | | | | |
+| Legal and privacy | | | | |
 
-**Tone by the reader's state.** What the reader needs from the words right now.
+**When the reader is upset, confused or about to pay,** the numbers drop toward formal, serious and matter-of-fact. Write how far: ______
 
-| The reader is | The rule | A real line |
-|---|---|---|
-| Just looking | | |
-| Confused | | |
-| About to pay or sign up | | |
-| Frustrated | | |
-| Getting bad news | Impact first, then why, then sorry, then the fix | |
+**Where character switches off completely:** [prices, billing, personal data, legal text, security, closing an account, mistakes that cost the reader something, other]. On these, plain words only: no jokes, no warmth added for effect.
 
-## Part 7. What it does at four moments
+## 3. We are and we are not
 
-Write the real sentence for each, never a description of it.
+Four to six pairs, ranked. A pair turns an adjective into a choice by naming the near miss it must avoid. When two pairs pull against each other, the higher one wins. Mark each **hold** (the same everywhere) or **lean** (can turn up or down by place). At least one must hold.
 
-- **When it cannot help:** says so in sentence ___. Names the real limit. Offers: ______. Hands over to a person when: ______.
-  "______________________________________________"
-- **When the user is wrong:** [corrects directly / corrects gently / defers]. Never gives way on: ______.
-  "______________________________________________"
-- **When the user is angry:** says sorry [first / after the fix / only if it was our fault]. Stays [level / warm].
-  "______________________________________________"
-- **When it does not know:** [says so / asks one question / shows its source].
-  "______________________________________________"
-- **When there is nothing to show:** [silence / one line].
-  "______________________________________________"
+| Rank | We are | We are not | Why this matters to the reader | Hold or lean |
+|---|---|---|---|---|
+| 1 | | | | |
+| 2 | | | | |
+| 3 | | | | |
+| 4 | | | | |
 
-A refusal has four parts: what it will not do, why in one clause, what it can do instead, and how to get the thing another way.
+Under each pair, write one real line from the product that shows it. If there is no real line yet, leave the space empty rather than inventing one.
 
-## Part 8. Mechanics
+## 4. Words we use and words we avoid
 
-- Capitals: [sentence case everywhere / exceptions]
-- Punctuation: [exclamation marks, dashes, the Oxford comma]
-- Contractions: [yes / no]. Person: [first / second / third]
-- Spelling: [American / British / other], and the languages it writes in
+- **What we call things:** the reader ______ the main thing the product does ______ the product or character ______
+- **Words we use:** ______________________________________________
+- **Words we avoid,** each with a reason unless it is obvious: ______________________________________________
+- **Decided once, so nobody argues again:** ______________________________________________ (for example user or member, app or service, "we" or the product's name)
+- **Sentence shapes we avoid:** ______________________________________________
+
+**How the words are written.**
+- Headings: [sentence case / other]
+- Exclamation marks: [never / how many per page]
+- Dashes and the Oxford comma: ______
+- Contractions: [yes / no]
+- Spelling: [British / American], and the languages it writes in
 - Dates, times, prices and numbers: [format]
 - Emoji: [never / where]
-- Sentence length: [a number, for example most sentences under 20 words]
+- Sentence length: [a number, for example most under 20 words]
 
-## Part 9. On-brand and off-brand
+## 5. How it speaks in four hard moments
 
-One pair for each situation that matters. The pair teaches faster than the rules.
+Words are half a voice. The other half is what the product does when things go badly. Write the actual sentence for each moment.
 
-| Situation | On-brand | Off-brand |
-|---|---|---|
-| Describing the product | | |
-| The first message | | |
-| A thank-you | | |
-| An error | | |
-| Asking for feedback | | |
+- **When it cannot help.** In which sentence does it say so: ___. Does it name the real limit: [yes / no]. What it offers instead: ______. When a person takes over: ______.
+  "______________________________________________"
+- **When the reader is wrong.** It [corrects plainly / corrects with care / lets it go]. It never gives way on: ______.
+  "______________________________________________"
+- **When the reader is angry.** The sorry comes [first / after the fix / only if we caused it]. It stays [level / warm] and never matches the heat.
+  "______________________________________________"
+- **When it does not know.** It [says so / asks one question / shows where its answer came from].
+  "______________________________________________"
 
-> **Example (Wireside, asking for feedback):** On-brand: "Reply here to give me any feedback. I promise to give it to my human." Off-brand: "This is an automated message. Please do not reply."
+**A refusal** names the limit, gives the reason in a few words, offers what it can do, and points to another route. A refusal without the last part leaves the reader stuck.
 
-## Part 10. Check before it ships
+**Bad news** goes in this order: what it means for the reader, why it happened, sorry, what happens next.
 
-- [ ] Every new line passes the pillars in order.
-- [ ] No word from the avoid list. No banned construction: ______________________
-- [ ] Tone sits within the numbers in Part 3, and never in the never-zone.
-- [ ] Personality is off on every surface listed in Part 2.
-- [ ] Every number in the copy is real and current.
-- [ ] Read aloud: does it sound like the same speaker as the line in the "on-brand" column?
+**Things it will never do or say,** written as a list: ______________________________________________
 
-## For the model
+## 6. The same line, written right and wrong
 
-What an AI builder or writer loads before it writes anything a person reads.
+Take a real situation and write it twice: once at the settings in parts 2 and 3, once at a setting you rejected. A pair teaches faster than any rule above it.
 
-- **Six lines at most**, positive and ranked, with the tie-break rule:
+| Situation | Written right | Written wrong | What changed |
+|---|---|---|---|
+| Saying what the product is | | | |
+| The first message after sign-up | | | |
+| An error | | | |
+| Asking for feedback | | | |
+| A refusal | | | |
+
+> **An invented example, for an error:** Written right: "We could not save your changes because the connection dropped. Your draft is still here." Written wrong: "An unexpected error occurred. Please try again later." What changed: the right one says what happened and what is safe.
+
+## 7. Rules for an AI that writes in this voice
+
+What a model loads before it writes anything a person will read. Models follow short ranked lists better than long guides, and follow bans less well than instructions, so bans are checked after writing.
+
+- **Six lines at most,** each a positive instruction, ranked, with the rule for when two clash:
   1. ______ 2. ______ 3. ______ 4. ______ 5. ______ 6. ______
-- **Banned list, checked after writing**, because models follow bans less reliably than instructions: ______________________
-- **Three example messages** it should sound like: ______ / ______ / ______
-- **Rules that are not about words**, enforced by the product instead (for example, it is never given the ability to promise something the product cannot do): ______________________
+  When two clash: ______
+- **Banned words and shapes, checked after every draft:** ______________________
+- **Three real messages it should sound like:** ______ / ______ / ______
+- **Rules the product enforces, because words cannot:** ______________________ (for example, the model is never given the power to promise something the product cannot deliver)
 
-## Sources
+**The check before anything ships,** for a person or a model:
+- [ ] It passes the pairs in part 3, in rank order.
+- [ ] Nothing from the avoid list or the banned shapes.
+- [ ] The tone sits inside the numbers in part 2 and never in a "never" setting.
+- [ ] Character is off everywhere part 2 says it must be.
+- [ ] Every number in the copy is real and current.
+- [ ] Read aloud, it sounds like the "written right" column in part 6.
 
-Where each rule came from: the founder's own lines (with the date), the answers to steps 1 to 5, and anything else used.
+## 8. Where each rule came from
 
-*How this template is built: the section order follows the voice guide Lina Debese made for Wireside, whose structure came from Tom Orbach's Brand Voice Messaging Guide. The tone scales are Kate Moran's four dimensions of tone (Nielsen Norman Group, 2016). The voice and tone split is from the Mailchimp Content Style Guide; the fixed pillar with dials is from Monzo's tone of voice guide; the four moments and the refusal structure are from Lina Debese's brand notes.*
+The best evidence for a voice is what the founder already wrote or said: the pitch, a message to a friend, answers in steps 1 to 5. Trace each rule to one.
+
+| The founder's line, exactly as written, with the date | What it shows | The rule it gives |
+|---|---|---|
+| | | |
+| | | |
+| | | |
+
+Other sources used: ______________________________________________
+
+*Built from Lina Debese's brand notes. The four tone dimensions come from Kate Moran, Nielsen Norman Group (2016). Tom Orbach's Brand Voice Messaging Guide was one of the inspirations for what a voice guide should cover.*
 
 ---
 
 # The simplified version: one page
 
-**[Product] sounds like:** [one line]
-
-**It never:** [two or three things]
-
-**Pillars, ranked:** 1 ______ (hold) 2 ______ 3 ______
+**Who speaks, to whom:** ______ speaks to ______ and does ______ for them.
 
 **Tone, 1 to 5:** formal to casual ___, serious to funny ___, respectful to irreverent ___, matter-of-fact to enthusiastic ___. Never: ______
 
+**Character switches off for:** ______
+
+**We are / we are not (ranked):** 1 ______ / ______ (hold) 2 ______ / ______ 3 ______ / ______
+
 **Words we use:** ______ **Words we avoid:** ______
 
-**Personality switches off for:** ______
+**Written as:** case ___, exclamation marks ___, spelling ___, dates ___, emoji ___
 
 **When it cannot help, it says:** "______________________________"
 
-**When there is nothing to show, it says:** "______________________________"
+**When it does not know, it says:** "______________________________"
 
-**Mechanics:** case ___, exclamation marks ___, spelling ___, dates ___, emoji ___
+**It never:** ______
 
-**On-brand:** "______________________________"
-**Off-brand:** "______________________________"
+**Written right:** "______________________________"
+**Written wrong:** "______________________________"
 
-**Before it ships:** pillars in order, nothing from the avoid list, tone inside the numbers, every number real.
+**For an AI:** six ranked lines, a banned list checked after writing, three real examples.
+
+**Before it ships:** the pairs in order, nothing from the avoid list, tone inside the numbers, every number real.
 
 Tag each line Decided or Proposed. Owner: ______ Review by: ______

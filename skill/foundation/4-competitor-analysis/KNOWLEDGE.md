@@ -6,7 +6,7 @@ Claude does the scan between sessions; this file says how.
 
 ## 1. Pick about ten, in three groups, and map who else is around
 
-**What it is.** A short list in three groups: products built for this job, products built for a nearby job that people bend to fit, and the non-products from step 2 (a habit, a friend, a spreadsheet, doing nothing). Emily Kramer's ecosystem map adds two groups beside the competitors. Complements are the products and communities you could plug into. Frenemies sit between partner and rival: media, platforms, regulators, advisers, people who stopped using the category. Her example is pricing consultants for a pricing product, who might one day be replaced by it and today shape what buyers think.
+**What it is.** A short list in three groups: products built for this job, products built for a nearby job that people bend to fit, and the non-products from step 2 (a habit, a friend, a spreadsheet, doing nothing). Emily Kramer's ecosystem map adds two groups beside the competitors. Complements are the products and communities you could plug into. Frenemies sit between partner and rival: media, analysts, platforms, regulators, people who stopped using the category. Her example is pricing consultants for a pricing product, who might one day be replaced by it and today shape what buyers think.
 
 **How to use it with only an idea.** Start from the step 2 list and the products named in step 3's quotes, since real people mention those. Then search as a buyer would: "best [thing] for [situation]", "[known product] alternatives", app store category charts. If the product will live on someone else's platform, add the other products there, because users meet them first. Keep complements and frenemies in a short list of their own.
 
@@ -14,7 +14,7 @@ Claude does the scan between sessions; this file says how.
 
 **The mistake.** Listing look-alikes only, when the first thing a person tries is often a habit or a free tool.
 
-**Credit.** Emily Kramer, MKT1 Field Guide to B2B startup marketing, Part 2 (hub, 2025-07-31), written for B2B startups; her templates are paywalled and only the public structure is used. The three groups and the platform rule: worked out while building Wireside, for this kit.
+**Credit.** Emily Kramer, MKT1 Field Guide to B2B startup marketing, Part 2 (hub, 2025-07-31), written for B2B startups; her templates are paywalled and only the public structure is used. The three groups and the platform rule: Lina Debese's own practice.
 
 ## 2. One card per company, compared on what the job needs
 
@@ -26,7 +26,7 @@ Claude does the scan between sessions; this file says how.
 
 **The mistake.** Quoting the angriest review. One angry voice is one person.
 
-**Credit.** The card and comparing on the job: worked out while building Wireside. Reading the newest 30 reviews: review mining in Lina Debese's brand teardown method. G2's prompted fields and the "sucks" searches: the proxy research methods in her product marketing notes.
+**Credit.** The card and comparing on the job: Lina Debese's own practice. Reading the newest 30 reviews: review mining in Lina Debese's brand teardown method. G2's prompted fields and the "sucks" searches: the proxy research methods in her product marketing notes.
 
 ## 3. Score them on what the buyer judges, with a do-nothing row
 
@@ -78,7 +78,7 @@ Claude does the scan between sessions; this file says how.
 
 ## 7. More of something people care about, rather than unique
 
-**What it is.** Mark Ritson's relative differentiation: you do not need an attribute nobody else has. You need more of something buyers in the category already value. Her notes name unique-but-irrelevant as the most common positioning failure in fintech.
+**What it is.** Mark Ritson's relative differentiation: you do not need an attribute nobody else has. You need more of something buyers in the category already value.
 
 **How to use it with only an idea.** Look at the scoring table. Pick the one criterion where the idea could credibly score higher, and check it came from step 3's quotes.
 
@@ -98,7 +98,7 @@ Claude does the scan between sessions; this file says how.
 
 **The mistake.** Treating "nobody does this" as proof that people want it.
 
-**Credit.** Gap against desert, with supply and demand kept apart: worked out while building Wireside. The three eras: Tamara Grominsky, PMM Camp #194, relaying Alex M H Smith (2026-10-04), second-hand; it does not apply to underserved or newly forming markets, and her notes mark a tension with research-first methods.
+**Credit.** Gap against desert, with supply and demand kept apart: Lina Debese's own practice. The three eras: Tamara Grominsky, PMM Camp #194, relaying Alex M H Smith (2026-10-04), second-hand; it does not apply to underserved or newly forming markets, and her notes mark a tension with research-first methods.
 
 ## Later, when you have customers
 

@@ -8,4 +8,4 @@ The full licence text is at https://creativecommons.org/licenses/by/4.0/legalcod
 
 ## Not covered
 
-The "Lina Debese" name mark and the Nanda Devi mountain artwork in `assets/` and `index.html` are her personal brand. Please do not reuse them. Everything else is yours to use with credit: the six questions, the skill, the templates, the wheel diagram's structure and the build scripts.
+The "Lina Debese" logo and the Nanda Devi mountain artwork in `assets/` and `index.html` are her personal brand. Please do not reuse them. Everything else is yours to use with credit: the six steps, the skill, the templates, the wheel diagram's structure and the build scripts.

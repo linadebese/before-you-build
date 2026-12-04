@@ -42,11 +42,11 @@ This step names the progress one person is trying to make, the situation that pu
 
 **What it is.** Jenni Romaniuk's category entry points are the needs, occasions and situations that send someone into a category. The useful part here is the unit: a situation, in the buyer's own words. "When I've just moved to a city and my evenings are empty" is a situation. "Urban professionals who value experiences" is a persona, and it has already thrown away the part you need. A first cut of the ideal customer profile (ICP) written this way says who and when.
 
-**With only an idea.** Walk a grid of prompts over the last time the person needed this: why, when, where, while doing what, with or for whom, with what else, and how they felt (read from behaviour, as in method 2). Keep each answer as a full phrase, then pull out two or three candidate situations. Guess, and label as guesses, how common each is, how believable the product's fit is, and how contested it already is.
+**With only an idea.** Walk a grid of prompts over the last time the person needed this: why, when, where, while doing what, with or for whom, and with what else. Skip the feeling prompt; read the feeling from what they did, who they told and what they hid, as in method 2. Keep each answer as a full phrase, then pull out two or three candidate situations. Guess, and label as guesses, how common each is, how believable the product's fit is, and how contested it already is.
 
 **The check.** Does each line start with a person's moment? If it starts with a benefit or an adjective, rewrite it.
 
-**The mistake.** Renaming personas as entry points, writing them in company language, or picking a situation the product fits well but people rarely meet. Romaniuk warns that winning rare entry points still loses. She has also warned that loose use is turning the term into a buzzword.
+**The mistake.** Renaming personas as entry points, writing them in company language, or picking a situation the product fits well but people rarely meet. The guide behind the three scores warns that owning a rare entry point is worth little. She has also warned that loose use is turning the term into a buzzword.
 
 **Credit.** Jenni Romaniuk, *Better Brand Health* (2023; the source notes say her own site gives 2022 in one place), and her blog post of 8 April 2025. The list of prompts is secondary-sourced: three versions circulate, so treat the structure as sound and the exact wording as unconfirmed against her book. The three scores come from a secondary guide by Quantilope.
 
@@ -64,7 +64,7 @@ This step names the progress one person is trying to make, the situation that pu
 
 ## 6. A first group you can name and reach
 
-**What it is.** Bill Aulet's test for an end-user profile: name ten real, contactable people who match it, and if you cannot, the profile is too abstract. Geoffrey Moore adds that a good first segment talks among itself, has a reason to act now and is not locked into an entrenched rival. Lenny Rachitsky found that the founders he interviewed first drew their ICP too broadly and fixed it by narrowing. Granola chose its first users for loudness rather than size: investors, because they talk in public and to founders all day.
+**What it is.** Bill Aulet's test for an end-user profile: name ten real, contactable people who match it, and if you cannot, the profile is too abstract. Geoffrey Moore adds that a good first segment talks among itself, has a reason to act now and is not locked into an entrenched rival. Lenny Rachitsky found that every founder he interviewed first got the ICP wrong, and the fix was to get more specific. Granola chose its first users for loudness rather than size: investors, because they talk in public and to founders all day.
 
 **With only an idea.** "Name ten people in that situation whom you could message this week." Then: "Of the people with this problem, who talks to the most others who have it?"
 
@@ -76,7 +76,7 @@ This step names the progress one person is trying to make, the situation that pu
 
 ## 7. How often, and what would they give for it
 
-**What it is.** A real problem can still fail to carry a product. Ant Murphy argues value is an exchange: the customer gives money, time, attention or data, and only a trade worth making on both sides counts. Two real problems he worked on failed. Petrol stations unsuited to trucks failed on frequency, because drivers on fixed routes already know their stops and meet the problem every couple of months. Gift shopping failed on complexity, because preferences are personal and people would not pay for anything short of recommendations that truly fit.
+**What it is.** A real problem can still fail to carry a product. Ant Murphy argues value is an exchange: the customer gives money, time, attention or data, and only a trade worth making on both sides counts. Two problems from ustwo client work failed. Petrol stations unsuited to trucks failed on frequency, because drivers on fixed routes already know their stops and meet the problem every couple of months. Gift shopping failed on complexity, because preferences are personal and people would not pay for anything short of recommendations that fit.
 
 **With only an idea.** Ask how often this happens to one person and what they would give up to have it gone. The gift case warns any idea that promises to know someone's taste: the bar for "fits me" is high.
 

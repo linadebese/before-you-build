@@ -10,7 +10,7 @@ Positioning decides what people will think the product is when they first meet i
 
 **The check.** "Name two boxes you could be placed in. In which one are you the obvious pick, and in which one do you lose?"
 
-**The mistake.** Picking the box that feels comfortable to the team, or the biggest-sounding one, over the one that makes the value plain to the buyer. Of Dunford's three games (beat the leader head to head, win a smaller part of an existing market, create a new game), a new product usually plays the middle one.
+**The mistake.** Picking the box that feels comfortable to the team, or the biggest-sounding one, over the one that makes the value plain to the buyer. Of Dunford's three positioning strategies (head to head, big fish in a small pond, create a new game), a new product usually plays the middle one.
 
 **Credit.** Al Ries and Jack Trout, *Positioning: The Battle for Your Mind* (1981). April Dunford, *Obviously Awesome* (2019). The frame-of-reference rule is from Lina's notes, which name no source.
 
@@ -18,23 +18,23 @@ Positioning decides what people will think the product is when they first meet i
 
 **What it is.** The *Play Bigger* authors argue that the companies that take most of a market design and own a category. Their decision tree is stricter. Are you ten times different from existing solutions on something buyers care about? If not, play in an existing category and win on being different inside it. If so, is the existing frame actively hurting how buyers see you? If not, stay in it. If it is, do you have eighteen months or more of money and a founder willing to teach the market a new name? If not, wait, because a half-built category tends to be taken by someone else.
 
-**With only an idea.** Run the three gates honestly. Most stop at the first or second gate. If they still want a new box, find the known thing it can be explained through ("it's like X, but ...") so people have a ladder to hang it on.
+**With only an idea.** Run the three gates honestly. If they still want a new box, find the known thing it can be explained through ("it's like X, but ...") so people have a ladder to hang it on.
 
-**The check.** The category honesty test from Lina's operator notes: do buyers use the category name without being prompted? At idea stage, describe the product to five people, ask each to describe it to a friend, and write down their words. If nobody uses the new name, it is a claim, and the page should say so.
+**The check.** The category honesty test from Lina's operator notes: do buyers use the category name without being prompted? Kit adaptation for idea stage: describe the product to five people, ask each to describe it to a friend, and write down their words. If nobody uses the new name, it is a claim, and the page should say so.
 
 **The mistake.** Believing you invented a category while buyers still call it the old thing, or trying to create a new category and play in the old one at once, so the two messages cancel out.
 
-**Credit.** Ramadan, Peterson, Lochhead and Maney, *Play Bigger* (2016). Lina's files differ on the authors: one credits Christopher Lochhead with Ramadan and Maney and gives no year. The honesty questions are her own operator lens on the book.
+**Credit.** Ramadan, Peterson, Lochhead and Maney, *Play Bigger* (2016). The honesty questions are her own operator lens on the book.
 
 ## 3. The enemy
 
 **What it is.** Harry Dry says a company has three kinds of enemy: a competing approach to the same problem, a belief you stand against, or a direct competitor. Beliefs must come out of the product and point back at it; in his words, you don't invent them. To find which applies he uses Dunford's question, which he calls the most important in marketing: what are we actually competing against? Andy Raskin goes further: the enemy is rarely a competitor and more often an old mindset, a broken process or an assumption holding the buyer back. He lists naming a competitor as the enemy as a mistake, because it looks small and defensive.
 
-**With only an idea.** Start from the alternatives in step 2. A habit or a situation usually makes the best enemy at this stage, because everyone already dislikes it and it cannot answer back. Wireside's enemy was a situation: finding things by luck in feeds and groups.
+**With only an idea.** Start from the alternatives in step 2. A habit or a situation usually makes the best enemy at this stage, because everyone already dislikes it and it cannot answer back. Wireside's pitch was framed against finding things by luck in feeds and groups, never against event apps.
 
 **The check.** "Which kind of enemy is this: a way of doing it, a belief, or a company? What can you point to that shows it is real?" Then Lina's enemy test: does the reason you give make what you do look obvious?
 
-**The mistake.** An invented villain, or one with no evidence behind it. Dry also warns against sneering: name the enemy plainly and still respect the people who chose it.
+**The mistake.** An invented villain, or one with no evidence behind it. Dry's 2020 advice was to respect the competition; by 2024 he said to pick an enemy and position against it hard.
 
 **Credit.** Harry Dry, Exit Five podcast #303, recorded at Drive 2025, published 2025-11-13 (auto-generated transcript), and his Marketing Examples brand positioning guide (first archived 2020). Andy Raskin, "The Greatest Sales Deck I've Ever Seen", andyraskin.com (no year in Lina's file). Dry's third kind sits in tension with Raskin; for an idea-stage product the kit leans to Raskin.
 
@@ -66,13 +66,13 @@ Positioning decides what people will think the product is when they first meet i
 
 **What it is.** The promise is what someone gets from the product, said plainly enough that they could hold you to it. Harry Dry calls a good promise one you can shake hands on, and he prefers a fact to an opinion: a number in place of an adjective. Lina's own rule is stricter: a promise must be keepable this week, checked against what the product does today. If it cannot be delivered now, cut the promise down or change the product. Behind it sit three proofs, each of which survives "so what".
 
-**With only an idea.** With nothing built, "today" means the first version as planned. Write the big claim the founder wants to make, then the number, from their own product or data, that would make it true, and whether they have it yet. A claim without its number goes on the page as one they will not make yet. Lina's operator notes give a shape for this, the evidence ladder: what we say, what backs it today, what would back it next, and by when. Wireside's big claim was "the small things". When the team counted its own events, the claim held in one city of four, so the rule became: do not say it for the other three.
+**With only an idea.** With nothing built, "today" means the first version as planned. Write the big claim the founder wants to make, then the number, from their own product or data, that would make it true, and whether they have it yet. A claim without its number goes on the page as one they will not make yet. Lina's operator notes give a shape for this, the evidence ladder: what we say, what backs it today, what would back it next, and by when. Wireside's big claim was "the small things", and it held in one city of four.
 
 **The check.** "Could a stranger check this promise this week? Which number would they look at?"
 
 **The mistake.** Pitching the claim before anyone counts. Lina's consumer notes add, with no source: claim a clear category and benefit first and earn a softer mood later, because a launch on mood alone leaves people unable to say why they should care.
 
-**Credit.** Lina Debese's own flow, the keepable test, learned on Wireside. Harry Dry, Marketing Examples guides and talks 2022 to 2026, for promises and facts. The evidence ladder is from Lina's operator notes, practitioner craft with no named source.
+**Credit.** Lina Debese's own practice, the keepable test. Harry Dry, Marketing Examples guides and talks 2022 to 2026, for promises and facts. The evidence ladder is from Lina's operator notes, practitioner craft with no named source.
 
 ## 7. Write the press release first
 

@@ -72,7 +72,7 @@ def figure(name, title_block, k):
 wide_title = '<text class="ttl" x="112" y="232">Before</text><text class="ttl" x="112" y="350">you build</text>'
 tall_title = '<text class="ttl" x="100" y="262">Before</text><text class="ttl" x="100" y="398">you build</text>'
 
-# ---------- the wheel: an idea in the middle, six questions around it, what you leave with outside
+# ---------- the wheel: an idea in the middle, six steps around it, what you leave with outside
 import math
 GETS = [('The job', "and a first cut of who it's for, your ICP"),
         ('Your real alternatives', 'including doing nothing'),
@@ -90,7 +90,7 @@ def pt(cx, cy, r, deg):
 
 def wheel(name, W, H, cx, cy, rin, rout, outer):
     o = [f'<svg class="wheel wheel--{name}" viewBox="0 0 {W} {H}" role="img" aria-label="A wheel. In the middle: '
-         f'you come in with an idea. Around it, six steps. Outside, what each one leaves you with: '
+         f'you come in with an idea. Around it, six steps: ' + ', '.join(s.lower() for s in STEPS) + f'. Outside, what each one leaves you with: '
          f'{"; ".join(g[0].lower() for g in GETS)}.">', '<defs>']
     rl = rout - 38  # baseline band for the curved labels
     for i in range(6):

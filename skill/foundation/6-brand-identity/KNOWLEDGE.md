@@ -4,7 +4,7 @@ This step turns the first five into something people can see and hear: a name, a
 
 ## 1. Only the name is a one-way door
 
-**What it is.** Jeff Bezos split decisions into Type 1, close to irreversible and made slowly, and Type 2, reversible and made fast. Lina's brand notes sort brand decisions by what they cost to unwind. The legal name, the domain and the name people know you by are one-way. Accent colours, illustration style, a tagline and landing page copy are two-way. One rule keeps this honest: time converts doors, because almost anything becomes one-way once customers use it to find you.
+**What it is.** Jeff Bezos split decisions into Type 1, close to irreversible and made slowly, and Type 2, reversible and made fast. Lina's brand notes sort brand decisions by what they cost to unwind. The legal name, the domain and the name people know you by are one-way. So is a category claim made in public. Accent colours, illustration style, a tagline and landing page copy are two-way. One rule keeps this honest: time converts doors, because almost anything becomes one-way once customers use it to find you.
 
 **With only an idea.** Treat the name as the one slow decision. Everything else is a first version with a date to look at it again. Choose assets that are not tied to what the product does today: her notes say an abstract mark, a colour, a type system and a voice "survive three pivots", while a name that describes today's feature does not. When the business changes, the position moves and the assets stay, because the assets are what people remember.
 
@@ -64,7 +64,7 @@ This step turns the first five into something people can see and hear: a name, a
 
 ## 6. Behaviour is voice
 
-**What it is.** Word choice is one half of a voice. The other half is what the product does at four moments: when it cannot help, when the user is wrong, when the user is angry, and when it does not know. A good refusal says what it will not do, why in one clause, what it can do instead, and how to get the thing another way. Naming the real limit reads as honest; "I'm unable to assist with that" reads as evasive. For AI products, her notes add a ladder from an unnamed feature to a character with a human first name, with one rule: climb only as far as your worst realistic failure allows. Personality switches off around money, legal text and security.
+**What it is.** Word choice is one half of a voice. The other half is what the product does at four moments: when it cannot help, when the user is wrong, when the user is angry, and when it does not know. A good refusal names the limit, gives the reason in a few words, offers what it can do, and points to another route. Naming the real limit reads as honest; "I'm unable to assist with that" reads as evasive. For AI products, her notes add a ladder from an unnamed feature to a character with a human first name, with one rule: climb only as far as your worst realistic failure allows. Personality switches off around money, legal text and security.
 
 **With only an idea.** Write the actual sentence for each moment now. For anything a model will write, the voice guide becomes at most six short instructions, a banned list checked after generation, and three example messages.
 

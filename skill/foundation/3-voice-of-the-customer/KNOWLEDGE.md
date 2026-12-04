@@ -2,7 +2,7 @@
 
 Step 3 collects what people say about the problem when nobody is selling them anything. It comes after the job and the alternatives because by then you know whose words to look for and which habits they might be complaining about. It comes before the competitor scan because the gap you find in step 4 only counts if someone in step 3 asked for it.
 
-Claude does the reading between sessions and the founder reacts to it, so most of this file says how to read: where, what to search, how to tag and count, and what an AI must never do.
+Claude does the reading between sessions and the founder reacts to it.
 
 ## 1. The buyer language harvest
 
@@ -20,7 +20,7 @@ Claude does the reading between sessions and the founder reacts to it, so most o
 
 **The mistake.** Skimming the top three results, paraphrasing instead of copying, or keeping only quotes that agree with the idea.
 
-**Credit.** The buyer language harvest and the proxy methods around it (Reddit, G2, Capterra and TrustRadius, LinkedIn mining) are in Lina Debese's product marketing notes, which name no author for the harvest itself. The consumer sources come from her consumer buyer behaviour notes. The notes also claim a conversion gain for copy written this way; that figure has no source and is left out here.
+**Credit.** The buyer language harvest and the proxy methods around it (Reddit, G2, Capterra and TrustRadius, LinkedIn mining) are in Lina Debese's product marketing notes, which name no author for the harvest itself. The consumer sources come from her consumer buyer behaviour notes.
 
 ## 2. Tagging every quote
 
@@ -32,13 +32,13 @@ Bob Moesta's four forces sort the same quotes another way: what pushed people aw
 
 **The check.** Can every summary line point at a quote? Is there anything under anxiety and habit, or only under push?
 
-**The mistake.** Skipping the forces that resist change. Moesta's notes say anxiety is where the useful message usually is, and teams leave it out because it feels negative.
+**The mistake.** Skipping the forces that resist change. Moesta's notes say most messaging ignores anxiety, and teams leave it out because it feels negative.
 
 **Credit.** Four forces and the switch interview: Bob Moesta and Greg Engle, *Demand-Side Sales 101* (2020). Verbatim quotes under each heading: Adele Revella, *Buyer Personas* (Wiley, 2015). The five tags: the buyer language harvest in Lina Debese's notes.
 
 ## 3. Whole phrases, never labels
 
-**What it is.** Keep the full sentence a person wrote. Her notes on Jenni Romaniuk's category entry points give the example: a sentence about hiring your first employee and suddenly being responsible for someone is a real situation, while "business growth trigger" is a label that has already thrown away the useful part.
+**What it is.** Keep the full sentence a person wrote. Her notes on Jenni Romaniuk's category entry points give the example: a sentence about moving to a new city and having empty evenings is a real situation, while "business growth trigger" is a label that has already thrown away the useful part.
 
 **How to use it with only an idea.** When you write a quote into `research/words.md`, write the whole sentence. When you summarise, quote first and summarise second. Romaniuk's "Ws" (why, when, where, while, with whom, with what) are a good lens for reading the pile: which situations does it describe, and which are missing? Use them to read what people wrote. Do not turn them into questions for the founder, because the last W asks how people feel, and this kit asks about behaviour instead (section 7).
 
@@ -50,7 +50,7 @@ Bob Moesta's four forces sort the same quotes another way: what pushed people aw
 
 ## 4. Counting people, not quotes
 
-**What it is.** The number that matters is how many different people the evidence comes from. Twenty quotes from one person is one voice. One review is one person. The founder's own story is one person too.
+**What it is.** The number that matters is how many different people the evidence comes from. Twenty quotes from one person, one review, or the founder's own story each count as one voice.
 
 **How to use it.** Count unique writers by handle or name. Keep three counts apart: people writing in public, people the founder talked to, and the founder. Report the date range of the quotes, because old complaints may already be fixed.
 
@@ -87,8 +87,8 @@ Bob Moesta's four forces sort the same quotes another way: what pushed people aw
 ## 7. What an AI must not do
 
 - **Never invent a quote, a number or a person.** If a place could not be read, say so and name it. Many forums and groups block automated reading. If a site shows a CAPTCHA or asks for a login, stop: a person has to go there.
-- **Never ask "would you use this?"** Her consumer research notes call self-reported intent unreliable; behaviour is what counts. Surveys are a last resort, because people answer what they think you want to hear.
-- **Ask about what happened, never how it felt.** Lina's rule from her brand-zero flow. In her notes a feeling question got nowhere, while "what would make you unsubscribe?" produced the promise.
+- **Never ask "would you use this?"** Her consumer research notes call self-reported intent unreliable; behaviour is what counts. Her buyer research notes call surveys a last resort, because people answer what they think you want to hear.
+- **Ask about what happened, never how it felt.** Read the feeling from what the person did, who they told and what they hid. Lina's rule from her brand-zero flow. In her notes a feeling question got nowhere, while "what would make you unsubscribe?" produced the promise.
 - **Never stand in for the conversations.** Her notes on AI in product marketing put it plainly: an AI can write up what people say, and cannot get them to say the truth. The senior pattern in those notes is to do the first five to ten conversations yourself and only then let AI help with synthesis. Synthetic personas are directional at best and smooth away the odd detail where real decisions come from.
 - **The AI can interview the founder.** Maddie Reese's flow, reported by Claire Vo, has the AI question the builder until the major questions are settled; it caught a wrong spec before money was spent. Vo's persona testing, where the AI acts as a type of user, is described as a proxy that does not replace talking to customers.
 
