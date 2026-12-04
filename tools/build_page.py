@@ -8,8 +8,8 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 C = json.load(open(os.path.join(ROOT, 'assets', 'coords.json')))
 
-STEPS = ['What they want', 'What they do now', 'What they say', 'Who else is there', "How you'll be seen", 'How it should feel']
-SIDE = ['R', 'R', 'L', 'L', 'L', 'L']  # which side of the camp the label sits on
+STEPS = ['Jobs to be done', 'Competitive alternatives', 'Voice of the customer', 'Competitor analysis', 'Positioning', 'Brand identity']
+SIDE = ['R', 'R', 'R', 'L', 'L', 'L']  # which side of the camp the label sits on
 
 PEAK = ('M1.2 10.6 Q4.4 9.9 5.7 7.3 Q7.3 3.5 8.5 2.2 Q8.9 1.8 9.3 2.4 Q10.3 4.1 11.2 5.7 '
         'Q11.9 4.8 12.8 4 Q13.2 3.6 13.6 4.2 Q15.4 7.2 18.7 10.3')
@@ -44,7 +44,7 @@ def figure(name, title_block, k):
     route = smooth([start] + camps + [summit])
     t = 9 * k  # tent half-width
     out = [f'<svg class="route route--{name}" viewBox="0 0 {W} {H}" role="img" '
-           f'aria-label="Six camps on a route up a mountain, one for each question: '
+           f'aria-label="Six camps on a route up a mountain, one for each step: '
            f'{", ".join(STEPS).lower()}. The summit is marked ready to build.">']
     out.append(f'<image href="assets/mountain-{name}.png" width="{W}" height="{H}"/>')
     out.append(f'<image class="glow" href="assets/glow-{name}.png" width="{W}" height="{H}"/>')
@@ -74,12 +74,12 @@ tall_title = '<text class="ttl" x="100" y="262">Before</text><text class="ttl" x
 
 # ---------- the wheel: an idea in the middle, six questions around it, what you leave with outside
 import math
-GETS = [('Jobs to be done', "and a first cut of who it's for, your ICP"),
+GETS = [('The job', "and a first cut of who it's for, your ICP"),
         ('Your real alternatives', 'including doing nothing'),
         ("Your customers' own words", 'real quotes, counted by person'),
         ('Your competitors', 'and the gap they leave'),
-        ('Your positioning', 'the category you compete in'),
-        ('Your inspirations', 'what it should feel like')]
+        ('Your positioning', 'your category, and who you are against'),
+        ('Your name, voice and look', 'ready for an AI to build from')]
 RAMP = ['#16255F', '#1C3283', '#233C9B', '#2B44A4', '#3A55B5', '#4A65C4']
 
 
@@ -90,7 +90,7 @@ def pt(cx, cy, r, deg):
 
 def wheel(name, W, H, cx, cy, rin, rout, outer):
     o = [f'<svg class="wheel wheel--{name}" viewBox="0 0 {W} {H}" role="img" aria-label="A wheel. In the middle: '
-         f'you come in with an idea. Around it, six questions. Outside, what each one leaves you with: '
+         f'you come in with an idea. Around it, six steps. Outside, what each one leaves you with: '
          f'{"; ".join(g[0].lower() for g in GETS)}.">', '<defs>']
     rl = rout - 38  # baseline band for the curved labels
     for i in range(6):

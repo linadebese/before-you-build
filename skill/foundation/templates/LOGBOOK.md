@@ -2,17 +2,17 @@
 
 Product: 
 Started: 
-Planned: 90 minutes, three sessions
+Planned: two hours, four sittings
 
-| # | Question | Where it stands | Planned | Used | Notes |
+| # | Step | Where it stands | Planned | Used | Notes |
 |---|---|---|---|---|---|
-| 1 | What are people trying to do? | Not started | 15 | 0 | |
-| 2 | What do they do now? | Not started | 15 | 0 | |
-| 3 | What do they say about it? | Not started | 15 | 0 | |
-| 4 | Who else is fixing it? | Not started | 15 | 0 | |
-| 5 | What will people think you are? | Not started | 15 | 0 | |
-| 6 | What should it feel like? | Not started | 15 | 0 | |
-| | Total | | 90 | 0 | |
+| 1 | Jobs to be done | Not started | 15 | 0 | |
+| 2 | Competitive alternatives | Not started | 15 | 0 | |
+| 3 | Voice of the customer | Not started | 15 | 0 | |
+| 4 | Competitor analysis | Not started | 15 | 0 | |
+| 5 | Positioning | Not started | 30 | 0 | |
+| 6 | Brand identity | Not started | 30 | 0 | |
+| | Total | | 120 | 0 | |
 
 "Where it stands" is one of: Not started. Open (questions left: ...). Decided (date). Set aside (reason, in their words).
 
@@ -23,16 +23,18 @@ Planned: 90 minutes, three sessions
 
 
 ## Homework
-- [ ] Collect people's own words (before session 2)
-- [ ] Look at about ten products like this one (before session 2)
-- [ ] Draft the page (before session 3)
+- [ ] Collect people's own words (before sitting 2)
+- [ ] Look at about ten products like this one (before sitting 2)
+- [ ] Draft two versions of the position (before sitting 3)
+- [ ] Shortlist names and prepare two or three looks (before sitting 4)
 
 ## Sessions
-| Session | Date | Started | Ended | Minutes | Steps covered |
+| Sitting | Date | Started | Ended | Minutes | Steps covered |
 |---|---|---|---|---|---|
 | 1 | | | | | |
 | 2 | | | | | |
 | 3 | | | | | |
+| 4 | | | | | |
 
 ## Closing note
 What took longest, and why:

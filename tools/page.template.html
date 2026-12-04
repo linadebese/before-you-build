@@ -83,8 +83,8 @@ p { max-width: 36em; }
 .step { display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 320px); gap: 8px 40px; padding: 34px 0 38px; border-top: 1px solid var(--rule); }
 .steps { margin-top: 48px; border-bottom: 1px solid var(--rule); }
 .step__n { font-weight: 300; font-size: 92px; line-height: .86; letter-spacing: -0.04em; color: var(--sky); }
-.step h3 { font-weight: 400; font-size: 32px; line-height: 1.12; letter-spacing: -0.015em; margin: 6px 0 8px; }
-.step__q { font-style: italic; font-size: 22px; line-height: 1.3; margin: 0 0 12px; color: var(--sky); }
+.step h3 { font-weight: 400; font-size: 32px; line-height: 1.12; letter-spacing: -0.015em; margin: 6px 0 4px; }
+.step__q { font-style: italic; font-size: 21px; line-height: 1.3; margin: 0 0 8px; color: var(--sky); }
 .step__why { margin: 0; color: var(--stone); }
 .step__side { display: grid; gap: 16px; align-content: start; font-size: 17px; line-height: 1.4; }
 .step__side p { margin: 0; }
@@ -96,7 +96,7 @@ p { max-width: 36em; }
   .step__side { grid-column: 2; margin-top: 14px; }
 }
 
-.run { display: grid; grid-template-columns: 1.25fr .9fr 1.25fr .9fr 1.25fr; gap: 0; margin-top: 48px; align-items: stretch; }
+.run { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin-top: 48px; align-items: stretch; }
 .leg { padding: 22px 22px 26px; display: grid; align-content: start; gap: 10px; font-size: 17px; line-height: 1.4; }
 .leg p { margin: 0; }
 .leg--you { background: var(--sky); color: var(--snow); }
@@ -124,19 +124,20 @@ p { max-width: 36em; }
 .gets b { font-weight: 400; color: var(--sky); }
 @media (max-width: 860px) { .wheel--wide { display: none; } .wheel--small { display: block; } .gets { display: block; } }
 .w-num { font-family: var(--serif); font-weight: 300; font-size: 92px; fill: var(--snow); text-anchor: middle; dominant-baseline: central; }
-.w-lab { font-family: var(--caps); font-weight: 500; font-size: 19px; letter-spacing: .13em; fill: var(--snow); text-anchor: middle; }
+.w-lab { font-family: var(--caps); font-weight: 500; font-size: 16.5px; letter-spacing: .11em; fill: var(--snow); text-anchor: middle; }
 .w-in, .w-out { font-family: var(--caps); font-weight: 500; font-size: 14px; letter-spacing: .18em; fill: var(--stone); text-anchor: middle; }
 .w-idea { font-family: var(--serif); font-weight: 300; font-size: 80px; letter-spacing: -0.03em; fill: var(--sky); text-anchor: middle; }
 .w-get { font-family: var(--serif); font-size: 34px; letter-spacing: -0.01em; fill: var(--sky); }
 .w-sub { font-family: var(--serif); font-style: italic; font-size: 21px; fill: var(--stone); }
 .w-lead { stroke: var(--night); stroke-width: 1.5; opacity: .6; }
 .wheel--small .w-num { font-size: 84px; }
-.wheel--small .w-lab { font-size: 20px; letter-spacing: .1em; }
+.wheel--small .w-lab { font-size: 17px; letter-spacing: .08em; }
 .wheel--small .w-in { font-size: 15px; }
 .wheel--small .w-idea { font-size: 72px; }
 .behind { margin-top: 44px; border-bottom: 1px solid var(--rule); }
 .bq { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px 40px; padding: 30px 0 34px; border-top: 1px solid var(--rule); }
 .bq__n { font-weight: 300; font-size: 92px; line-height: .86; letter-spacing: -0.04em; color: var(--sky); }
+.bq h3 a { color: inherit; text-decoration-color: var(--sky); text-decoration-thickness: 1px; }
 .bq h3 { font-weight: 400; font-size: 28px; line-height: 1.12; letter-spacing: -0.015em; margin: 6px 0 14px; }
 .bq ul { list-style: none; margin: 0; padding: 0; }
 .bq li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 4px 28px; padding: 9px 0; border-top: 1px solid var(--rule); font-size: 18px; line-height: 1.35; }
@@ -161,7 +162,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 
 <section id="why" class="why">
   <p class="big">Build for everybody and you end up building for nobody.</p>
-  <p class="story">Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors and your positioning, on one page.</p>
+  <p class="story">Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors, your positioning and your brand identity, written into your project.</p>
 </section>
 
 <section id="wheel">
@@ -170,35 +171,37 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 <!--WHEEL_SMALL-->
   </figure>
   <ul class="gets">
-    <li><b>Jobs to be done</b>, and a first cut of who it's for, your ICP</li>
+    <li><b>The job</b>, and a first cut of who it's for, your ICP</li>
     <li><b>Your real alternatives</b>, including doing nothing</li>
     <li><b>Your customers' own words</b>, real quotes, counted by person</li>
     <li><b>Your competitors</b>, and the gap they leave</li>
-    <li><b>Your positioning</b>, the category you compete in</li>
-    <li><b>Your inspirations</b>, what it should feel like</li>
+    <li><b>Your positioning</b>, your category, and who you are against</li>
+    <li><b>Your name, voice and look</b>, ready for an AI to build from</li>
   </ul>
 </section>
 
 <section id="questions">
-  <h2>The six questions</h2>
+  <h2>The six steps</h2>
   <p class="lead">The examples come from Wireside, an app I built that emails you when an event in your city fits your taste.</p>
 
   <div class="steps">
     <article class="step">
       <div class="step__n">1</div>
       <div>
-        <h3>What are people trying to do?</h3>
+        <h3>Jobs to be done</h3>
+        <p class="step__q">What are people trying to do?</p>
         <p class="step__why">Look for the task behind the feature they ask for.</p>
       </div>
       <div class="step__side">
-        <p><span class="tag">You get</span>Jobs to be done, and a first cut of your ICP</p>
+        <p><span class="tag">You get</span>The job, and a first cut of your ICP</p>
         <p><span class="tag">Example</span>Find what's on in my city that fits me, without having to go looking.</p>
       </div>
     </article>
     <article class="step">
       <div class="step__n">2</div>
       <div>
-        <h3>What do they do now?</h3>
+        <h3>Competitive alternatives</h3>
+        <p class="step__q">What do they do now?</p>
         <p class="step__why">Doing nothing counts, and so does asking a friend.</p>
       </div>
       <div class="step__side">
@@ -209,7 +212,8 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <article class="step">
       <div class="step__n">3</div>
       <div>
-        <h3>What do they say about it?</h3>
+        <h3>Voice of the customer</h3>
+        <p class="step__q">What do they say about it?</p>
         <p class="step__why">The AI reads reviews and forums for you, and brings back real quotes.</p>
       </div>
       <div class="step__side">
@@ -220,7 +224,8 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <article class="step">
       <div class="step__n">4</div>
       <div>
-        <h3>Who else is fixing it?</h3>
+        <h3>Competitor analysis</h3>
+        <p class="step__q">Which companies already do this?</p>
         <p class="step__why">Read what their users complain about.</p>
       </div>
       <div class="step__side">
@@ -231,22 +236,24 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <article class="step">
       <div class="step__n">5</div>
       <div>
-        <h3>What will people think you are?</h3>
+        <h3>Positioning</h3>
+        <p class="step__q">What will people think you are?</p>
         <p class="step__why">People decide in seconds what kind of thing you are, and judge you against it.</p>
       </div>
       <div class="step__side">
-        <p><span class="tag">You get</span>Your positioning</p>
+        <p><span class="tag">You get</span>Your category, your position, and who you are against</p>
         <p><span class="tag">Example</span>Set against finding things by luck, and kept away from "event app".</p>
       </div>
     </article>
     <article class="step">
       <div class="step__n">6</div>
       <div>
-        <h3>What should it feel like?</h3>
-        <p class="step__why">Name the products that inspire you, from anywhere, and the idea each one gives you. You take the idea and make your own version.</p>
+        <h3>Brand identity</h3>
+        <p class="step__q">What should it feel like?</p>
+        <p class="step__why">The name, the voice and the look. You take ideas from products you admire and make your own version.</p>
       </div>
       <div class="step__side">
-        <p><span class="tag">You get</span>Your inspirations</p>
+        <p><span class="tag">You get</span>Your name, a voice guide and a visual guide</p>
         <p><span class="tag">Example</span>A dictation app shows your speech as a ribbon, which gave us the idea of drawing your week as one line.</p>
       </div>
     </article>
@@ -262,39 +269,39 @@ footer p { max-width: 62em; margin: 0 0 8px; }
       <span class="tag">First sitting</span>
       <div class="leg__t">30<small>MIN</small></div>
       <h3>You talk</h3>
-      <p>It asks the first two questions, one at a time, and pushes back when you are vague.</p>
-    </div>
-    <div class="leg leg--ai">
-      <p>Then it goes off and reads reviews, forums and about ten products like yours.</p>
+      <p>Steps 1 and 2. It asks one question at a time and pushes back when you are vague.</p>
     </div>
     <div class="leg leg--you">
       <span class="tag">Second sitting</span>
       <div class="leg__t">30<small>MIN</small></div>
       <h3>You react</h3>
-      <p>It shows you what it found, and you tell it what is wrong.</p>
-    </div>
-    <div class="leg leg--ai">
-      <p>Then it drafts your page.</p>
+      <p>Steps 3 and 4. Before this one it reads reviews and forums and looks at about ten companies, then shows you what it found.</p>
     </div>
     <div class="leg leg--you">
       <span class="tag">Third sitting</span>
       <div class="leg__t">30<small>MIN</small></div>
-      <h3>You decide</h3>
-      <p>You settle the last two questions and it finishes the page.</p>
+      <h3>You choose</h3>
+      <p>Step 5. It brings two versions of your position, and you pick one and sharpen it.</p>
+    </div>
+    <div class="leg leg--you">
+      <span class="tag">Fourth sitting</span>
+      <div class="leg__t">30<small>MIN</small></div>
+      <h3>You pick</h3>
+      <p>Step 6. It brings a shortlist of names and two or three looks, and you pick the name, the voice and the look.</p>
     </div>
   </div>
   <p class="sum">You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.</p>
-  <p class="sum">When you finish, it plugs the page into your project, so every AI session that builds for you reads it first.</p>
+  <p class="sum">Everything is written into your project as you go, so every AI session that builds for you reads it first.</p>
 </section>
 
 <section id="behind">
   <h2>What is behind it</h2>
-  <p class="lead">The skill is the set of instructions the AI follows when it interviews you. Its six questions draw on 32 methods, most from published work and a few of my own.</p>
+  <p class="lead">The skill is the set of instructions the AI follows when it interviews you. Its six steps draw on published work and a few methods of my own. Each step has a folder on GitHub with the full knowledge behind it.</p>
   <div class="behind">
     <div class="bq">
       <div class="bq__n">1</div>
       <div>
-        <h3>What are people trying to do?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/1-jobs-to-be-done">Jobs to be done</a></h3>
         <ul>
           <li><span class="m">Jobs to be done</span><span class="src">Clayton Christensen, <i>Competing Against Luck</i>, 2016</span></li>
           <li><span class="m">The task, the feeling, and how they want to be seen</span><span class="src">Christensen and Bob Moesta</span></li>
@@ -308,7 +315,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">2</div>
       <div>
-        <h3>What do they do now?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/2-competitive-alternatives">Competitive alternatives</a></h3>
         <ul>
           <li><span class="m">Competitive alternatives</span><span class="src">April Dunford, <i>Obviously Awesome</i>, 2019</span></li>
           <li><span class="m">The habit that already fills the moment</span><span class="src">Wendy Wood, <i>Good Habits, Bad Habits</i>, 2019</span></li>
@@ -322,7 +329,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">3</div>
       <div>
-        <h3>What do they say about it?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/3-voice-of-the-customer">Voice of the customer</a></h3>
         <ul>
           <li><span class="m">Switch interviews and the four forces</span><span class="src">Bob Moesta and Greg Engle, <i>Demand-Side Sales 101</i>, 2020</span></li>
           <li><span class="m">Their word for it, set beside yours</span><span class="src">My own product marketing notes</span></li>
@@ -334,7 +341,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">4</div>
       <div>
-        <h3>Who else is fixing it?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/4-competitor-analysis">Competitor analysis</a></h3>
         <ul>
           <li><span class="m">Scoring rivals on what the buyer judges</span><span class="src">Maja Voje, <i>Go-To-Market Strategist</i>, 2023</span></li>
           <li><span class="m">What they all say, and what none of them says</span><span class="src">Rory Woodbridge, The Product Marketer, 2026</span></li>
@@ -347,7 +354,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">5</div>
       <div>
-        <h3>What will people think you are?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/5-positioning">Positioning</a></h3>
         <ul>
           <li><span class="m">The ladder in the mind</span><span class="src">Al Ries and Jack Trout, <i>Positioning</i>, 1981</span></li>
           <li><span class="m">The frame that makes your value obvious</span><span class="src">April Dunford, <i>Obviously Awesome</i>, 2019</span></li>
@@ -362,7 +369,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">6</div>
       <div>
-        <h3>What should it feel like?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/6-brand-identity">Brand identity</a></h3>
         <ul>
           <li><span class="m">Four dimensions of tone</span><span class="src">Kate Moran, Nielsen Norman Group, 2016</span></li>
           <li><span class="m">Collect widely, then make your own version</span><span class="src">Harry Dry</span></li>

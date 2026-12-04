@@ -83,8 +83,8 @@ p { max-width: 36em; }
 .step { display: grid; grid-template-columns: 110px minmax(0, 1fr) minmax(0, 320px); gap: 8px 40px; padding: 34px 0 38px; border-top: 1px solid var(--rule); }
 .steps { margin-top: 48px; border-bottom: 1px solid var(--rule); }
 .step__n { font-weight: 300; font-size: 92px; line-height: .86; letter-spacing: -0.04em; color: var(--sky); }
-.step h3 { font-weight: 400; font-size: 32px; line-height: 1.12; letter-spacing: -0.015em; margin: 6px 0 8px; }
-.step__q { font-style: italic; font-size: 22px; line-height: 1.3; margin: 0 0 12px; color: var(--sky); }
+.step h3 { font-weight: 400; font-size: 32px; line-height: 1.12; letter-spacing: -0.015em; margin: 6px 0 4px; }
+.step__q { font-style: italic; font-size: 21px; line-height: 1.3; margin: 0 0 8px; color: var(--sky); }
 .step__why { margin: 0; color: var(--stone); }
 .step__side { display: grid; gap: 16px; align-content: start; font-size: 17px; line-height: 1.4; }
 .step__side p { margin: 0; }
@@ -96,7 +96,7 @@ p { max-width: 36em; }
   .step__side { grid-column: 2; margin-top: 14px; }
 }
 
-.run { display: grid; grid-template-columns: 1.25fr .9fr 1.25fr .9fr 1.25fr; gap: 0; margin-top: 48px; align-items: stretch; }
+.run { display: grid; grid-template-columns: repeat(4, 1fr); gap: 3px; margin-top: 48px; align-items: stretch; }
 .leg { padding: 22px 22px 26px; display: grid; align-content: start; gap: 10px; font-size: 17px; line-height: 1.4; }
 .leg p { margin: 0; }
 .leg--you { background: var(--sky); color: var(--snow); }
@@ -124,19 +124,20 @@ p { max-width: 36em; }
 .gets b { font-weight: 400; color: var(--sky); }
 @media (max-width: 860px) { .wheel--wide { display: none; } .wheel--small { display: block; } .gets { display: block; } }
 .w-num { font-family: var(--serif); font-weight: 300; font-size: 92px; fill: var(--snow); text-anchor: middle; dominant-baseline: central; }
-.w-lab { font-family: var(--caps); font-weight: 500; font-size: 19px; letter-spacing: .13em; fill: var(--snow); text-anchor: middle; }
+.w-lab { font-family: var(--caps); font-weight: 500; font-size: 16.5px; letter-spacing: .11em; fill: var(--snow); text-anchor: middle; }
 .w-in, .w-out { font-family: var(--caps); font-weight: 500; font-size: 14px; letter-spacing: .18em; fill: var(--stone); text-anchor: middle; }
 .w-idea { font-family: var(--serif); font-weight: 300; font-size: 80px; letter-spacing: -0.03em; fill: var(--sky); text-anchor: middle; }
 .w-get { font-family: var(--serif); font-size: 34px; letter-spacing: -0.01em; fill: var(--sky); }
 .w-sub { font-family: var(--serif); font-style: italic; font-size: 21px; fill: var(--stone); }
 .w-lead { stroke: var(--night); stroke-width: 1.5; opacity: .6; }
 .wheel--small .w-num { font-size: 84px; }
-.wheel--small .w-lab { font-size: 20px; letter-spacing: .1em; }
+.wheel--small .w-lab { font-size: 17px; letter-spacing: .08em; }
 .wheel--small .w-in { font-size: 15px; }
 .wheel--small .w-idea { font-size: 72px; }
 .behind { margin-top: 44px; border-bottom: 1px solid var(--rule); }
 .bq { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px 40px; padding: 30px 0 34px; border-top: 1px solid var(--rule); }
 .bq__n { font-weight: 300; font-size: 92px; line-height: .86; letter-spacing: -0.04em; color: var(--sky); }
+.bq h3 a { color: inherit; text-decoration-color: var(--sky); text-decoration-thickness: 1px; }
 .bq h3 { font-weight: 400; font-size: 28px; line-height: 1.12; letter-spacing: -0.015em; margin: 6px 0 14px; }
 .bq ul { list-style: none; margin: 0; padding: 0; }
 .bq li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 4px 28px; padding: 9px 0; border-top: 1px solid var(--rule); font-size: 18px; line-height: 1.35; }
@@ -152,46 +153,46 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 <header class="plate">
   <h1 class="vh">Before you build: the foundation in six steps</h1>
   <figure>
-<svg class="route route--wide" viewBox="0 0 1600 900" role="img" aria-label="Six camps on a route up a mountain, one for each question: what they want, what they do now, what they say, who else is there, how you'll be seen, how it should feel. The summit is marked ready to build.">
+<svg class="route route--wide" viewBox="0 0 1600 900" role="img" aria-label="Six camps on a route up a mountain, one for each step: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning, brand identity. The summit is marked ready to build.">
 <image href="assets/mountain-wide.png" width="1600" height="900"/>
 <image class="glow" href="assets/glow-wide.png" width="1600" height="900"/>
 <text class="ttl" x="112" y="232">Before</text><text class="ttl" x="112" y="350">you build</text>
 <path class="route__case" d="M717.8 907.0 C718.1 889.0 712.7 839.5 719.6 799.0 C726.5 758.5 748.7 710.5 759.2 664.0 C769.7 617.5 764.2 555.1 782.6 520.0 C801.0 484.9 845.3 475.0 869.9 453.4 C894.5 431.8 910.0 412.6 930.2 390.4 C950.5 368.2 973.1 343.6 991.4 320.2 C1009.7 296.8 1031.9 261.7 1040.0 250.0"/><path class="route__line" d="M717.8 907.0 C718.1 889.0 712.7 839.5 719.6 799.0 C726.5 758.5 748.7 710.5 759.2 664.0 C769.7 617.5 764.2 555.1 782.6 520.0 C801.0 484.9 845.3 475.0 869.9 453.4 C894.5 431.8 910.0 412.6 930.2 390.4 C950.5 368.2 973.1 343.6 991.4 320.2 C1009.7 296.8 1031.9 261.7 1040.0 250.0"/>
 <path class="route__climb" pathLength="1" d="M717.8 907.0 C718.1 889.0 712.7 839.5 719.6 799.0 C726.5 758.5 748.7 710.5 759.2 664.0 C769.7 617.5 764.2 555.1 782.6 520.0 C801.0 484.9 845.3 475.0 869.9 453.4 C894.5 431.8 910.0 412.6 930.2 390.4 C950.5 368.2 973.1 343.6 991.4 320.2 C1009.7 296.8 1031.9 261.7 1040.0 250.0"/>
 <polygon class="tent" points="710.6,806.2 728.6,806.2 719.6,790.0"/>
-<text class="lab" x="741.6" y="806.0"><tspan class="num">1</tspan><tspan class="nm" dx="9">WHAT THEY WANT</tspan></text>
+<text class="lab" x="741.6" y="806.0"><tspan class="num">1</tspan><tspan class="nm" dx="9">JOBS TO BE DONE</tspan></text>
 <polygon class="tent" points="750.2,671.2 768.2,671.2 759.2,655.0"/>
-<text class="lab" x="781.2" y="671.0"><tspan class="num">2</tspan><tspan class="nm" dx="9">WHAT THEY DO NOW</tspan></text>
+<text class="lab" x="781.2" y="671.0"><tspan class="num">2</tspan><tspan class="nm" dx="9">COMPETITIVE ALTERNATIVES</tspan></text>
 <polygon class="tent" points="773.6,527.2 791.6,527.2 782.6,511.0"/>
-<text class="lab lab--l" x="760.6" y="527.0"><tspan class="nm">WHAT THEY SAY</tspan><tspan class="num" dx="9">3</tspan></text>
+<text class="lab" x="804.6" y="527.0"><tspan class="num">3</tspan><tspan class="nm" dx="9">VOICE OF THE CUSTOMER</tspan></text>
 <polygon class="tent" points="860.9,460.6 878.9,460.6 869.9,444.4"/>
-<text class="lab lab--l" x="847.9" y="460.4"><tspan class="nm">WHO ELSE IS THERE</tspan><tspan class="num" dx="9">4</tspan></text>
+<text class="lab lab--l" x="847.9" y="460.4"><tspan class="nm">COMPETITOR ANALYSIS</tspan><tspan class="num" dx="9">4</tspan></text>
 <polygon class="tent" points="921.2,397.6 939.2,397.6 930.2,381.4"/>
-<text class="lab lab--l" x="908.2" y="397.4"><tspan class="nm">HOW YOU'LL BE SEEN</tspan><tspan class="num" dx="9">5</tspan></text>
+<text class="lab lab--l" x="908.2" y="397.4"><tspan class="nm">POSITIONING</tspan><tspan class="num" dx="9">5</tspan></text>
 <polygon class="tent" points="982.4,327.4 1000.4,327.4 991.4,311.2"/>
-<text class="lab lab--l" x="969.4" y="327.2"><tspan class="nm">HOW IT SHOULD FEEL</tspan><tspan class="num" dx="9">6</tspan></text>
+<text class="lab lab--l" x="969.4" y="327.2"><tspan class="nm">BRAND IDENTITY</tspan><tspan class="num" dx="9">6</tspan></text>
 <path class="flag" d="M1040.0 250.0 v-30 l17 6 l-17 6"/>
 <text class="top" x="1064.0" y="224.0"><tspan class="nm">READY TO BUILD</tspan></text>
 <g class="mark"><text x="120.0" y="856" font-size="29">Lina Debese</text><g transform="translate(261 844.1) scale(1.00)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.2 10.6 Q4.4 9.9 5.7 7.3 Q7.3 3.5 8.5 2.2 Q8.9 1.8 9.3 2.4 Q10.3 4.1 11.2 5.7 Q11.9 4.8 12.8 4 Q13.2 3.6 13.6 4.2 Q15.4 7.2 18.7 10.3" stroke-width="1.7"/><path d="M7.6 4.4 Q8.4 4.8 9.1 4.5" stroke-width="1.3"/></g></g>
 </svg>
-<svg class="route route--tall" viewBox="0 0 1080 1350" role="img" aria-label="Six camps on a route up a mountain, one for each question: what they want, what they do now, what they say, who else is there, how you'll be seen, how it should feel. The summit is marked ready to build.">
+<svg class="route route--tall" viewBox="0 0 1080 1350" role="img" aria-label="Six camps on a route up a mountain, one for each step: jobs to be done, competitive alternatives, voice of the customer, competitor analysis, positioning, brand identity. The summit is marked ready to build.">
 <image href="assets/mountain-tall.png" width="1080" height="1350"/>
 <image class="glow" href="assets/glow-tall.png" width="1080" height="1350"/>
 <text class="ttl" x="100" y="262">Before</text><text class="ttl" x="100" y="398">you build</text>
 <path class="route__case" d="M367.8 1197.0 C368.1 1179.0 362.7 1129.5 369.6 1089.0 C376.5 1048.5 398.7 1000.5 409.2 954.0 C419.7 907.5 414.2 845.1 432.6 810.0 C451.1 774.9 495.3 765.0 519.9 743.4 C544.5 721.8 560.0 702.6 580.2 680.4 C600.5 658.2 623.1 633.6 641.4 610.2 C659.7 586.8 681.9 551.7 690.0 540.0"/><path class="route__line" d="M367.8 1197.0 C368.1 1179.0 362.7 1129.5 369.6 1089.0 C376.5 1048.5 398.7 1000.5 409.2 954.0 C419.7 907.5 414.2 845.1 432.6 810.0 C451.1 774.9 495.3 765.0 519.9 743.4 C544.5 721.8 560.0 702.6 580.2 680.4 C600.5 658.2 623.1 633.6 641.4 610.2 C659.7 586.8 681.9 551.7 690.0 540.0"/>
 <path class="route__climb" pathLength="1" d="M367.8 1197.0 C368.1 1179.0 362.7 1129.5 369.6 1089.0 C376.5 1048.5 398.7 1000.5 409.2 954.0 C419.7 907.5 414.2 845.1 432.6 810.0 C451.1 774.9 495.3 765.0 519.9 743.4 C544.5 721.8 560.0 702.6 580.2 680.4 C600.5 658.2 623.1 633.6 641.4 610.2 C659.7 586.8 681.9 551.7 690.0 540.0"/>
 <polygon class="tent" points="353.9,1101.6 385.4,1101.6 369.6,1073.2"/>
-<text class="lab" x="408.1" y="1101.2"><tspan class="num">1</tspan><tspan class="nm" dx="16">WHAT THEY WANT</tspan></text>
+<text class="lab" x="408.1" y="1101.2"><tspan class="num">1</tspan><tspan class="nm" dx="16">JOBS TO BE DONE</tspan></text>
 <polygon class="tent" points="393.4,966.6 424.9,966.6 409.2,938.2"/>
-<text class="lab" x="447.7" y="966.2"><tspan class="num">2</tspan><tspan class="nm" dx="16">WHAT THEY DO NOW</tspan></text>
+<text class="lab" x="447.7" y="966.2"><tspan class="num">2</tspan><tspan class="nm" dx="16">COMPETITIVE ALTERNATIVES</tspan></text>
 <polygon class="tent" points="416.9,822.6 448.4,822.6 432.6,794.2"/>
-<text class="lab lab--l" x="394.1" y="822.2"><tspan class="nm">WHAT THEY SAY</tspan><tspan class="num" dx="16">3</tspan></text>
+<text class="lab" x="471.1" y="822.2"><tspan class="num">3</tspan><tspan class="nm" dx="16">VOICE OF THE CUSTOMER</tspan></text>
 <polygon class="tent" points="504.1,756.0 535.6,756.0 519.9,727.6"/>
-<text class="lab lab--l" x="481.4" y="755.6"><tspan class="nm">WHO ELSE IS THERE</tspan><tspan class="num" dx="16">4</tspan></text>
+<text class="lab lab--l" x="481.4" y="755.6"><tspan class="nm">COMPETITOR ANALYSIS</tspan><tspan class="num" dx="16">4</tspan></text>
 <polygon class="tent" points="564.5,693.0 596.0,693.0 580.2,664.6"/>
-<text class="lab lab--l" x="541.7" y="692.6"><tspan class="nm">HOW YOU'LL BE SEEN</tspan><tspan class="num" dx="16">5</tspan></text>
+<text class="lab lab--l" x="541.7" y="692.6"><tspan class="nm">POSITIONING</tspan><tspan class="num" dx="16">5</tspan></text>
 <polygon class="tent" points="625.6,622.8 657.1,622.8 641.4,594.5"/>
-<text class="lab lab--l" x="602.9" y="622.5"><tspan class="nm">HOW IT SHOULD FEEL</tspan><tspan class="num" dx="16">6</tspan></text>
+<text class="lab lab--l" x="602.9" y="622.5"><tspan class="nm">BRAND IDENTITY</tspan><tspan class="num" dx="16">6</tspan></text>
 <path class="flag" d="M690.0 540.0 v-52 l30 10 l-30 10"/>
 <text class="top" x="732.0" y="494.5"><tspan class="nm">READY TO BUILD</tspan></text>
 <g class="mark"><text x="108" y="1280" font-size="44">Lina Debese</text><g transform="translate(323 1262.0) scale(1.52)" fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M1.2 10.6 Q4.4 9.9 5.7 7.3 Q7.3 3.5 8.5 2.2 Q8.9 1.8 9.3 2.4 Q10.3 4.1 11.2 5.7 Q11.9 4.8 12.8 4 Q13.2 3.6 13.6 4.2 Q15.4 7.2 18.7 10.3" stroke-width="1.7"/><path d="M7.6 4.4 Q8.4 4.8 9.1 4.5" stroke-width="1.3"/></g></g>
@@ -203,12 +204,12 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 
 <section id="why" class="why">
   <p class="big">Build for everybody and you end up building for nobody.</p>
-  <p class="story">Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors and your positioning, on one page.</p>
+  <p class="story">Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors, your positioning and your brand identity, written into your project.</p>
 </section>
 
 <section id="wheel">
   <figure class="wheelbox">
-<svg class="wheel wheel--wide" viewBox="0 0 1560 1240" role="img" aria-label="A wheel. In the middle: you come in with an idea. Around it, six questions. Outside, what each one leaves you with: jobs to be done; your real alternatives; your customers' own words; your competitors; your positioning; your inspirations.">
+<svg class="wheel wheel--wide" viewBox="0 0 1560 1240" role="img" aria-label="A wheel. In the middle: you come in with an idea. Around it, six steps. Outside, what each one leaves you with: the job; your real alternatives; your customers' own words; your competitors; your positioning; your name, voice and look.">
 <defs>
 <path id="wide-arc0" d="M624.7 335.3 A342 342 0 0 1 935.3 335.3"/>
 <path id="wide-arc1" d="M966.3 353.2 A342 342 0 0 1 1121.5 622.1"/>
@@ -219,27 +220,27 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 </defs>
 <path fill="#16255F" d="M599.3 305.7 A380 380 0 0 1 960.7 305.7 L873.2 467.6 A196 196 0 0 0 686.8 467.6 Z"/>
 <text class="w-num" x="780.0" y="377.0">1</text>
-<text class="w-lab"><textPath href="#wide-arc0" startOffset="50%">WHAT THEY WANT</textPath></text>
+<text class="w-lab"><textPath href="#wide-arc0" startOffset="50%">JOBS TO BE DONE</textPath></text>
 <path fill="#1C3283" d="M979.1 316.3 A380 380 0 0 1 1159.9 629.4 L975.9 634.5 A196 196 0 0 0 882.7 473.1 Z"/>
 <text class="w-num" x="1007.8" y="508.5">2</text>
-<text class="w-lab"><textPath href="#wide-arc1" startOffset="50%">WHAT THEY DO NOW</textPath></text>
+<text class="w-lab"><textPath href="#wide-arc1" startOffset="50%">COMPETITIVE ALTERNATIVES</textPath></text>
 <path fill="#233C9B" d="M1159.9 650.6 A380 380 0 0 1 979.1 963.7 L882.7 806.9 A196 196 0 0 0 975.9 645.5 Z"/>
 <text class="w-num" x="1007.8" y="771.5">3</text>
-<text class="w-lab"><textPath href="#wide-arc2" startOffset="50%">WHAT THEY SAY</textPath></text>
+<text class="w-lab"><textPath href="#wide-arc2" startOffset="50%">VOICE OF THE CUSTOMER</textPath></text>
 <path fill="#2B44A4" d="M960.7 974.3 A380 380 0 0 1 599.3 974.3 L686.8 812.4 A196 196 0 0 0 873.2 812.4 Z"/>
 <text class="w-num" x="780.0" y="903.0">4</text>
-<text class="w-lab"><textPath href="#wide-arc3" startOffset="50%">WHO ELSE IS THERE</textPath></text>
+<text class="w-lab"><textPath href="#wide-arc3" startOffset="50%">COMPETITOR ANALYSIS</textPath></text>
 <path fill="#3A55B5" d="M580.9 963.7 A380 380 0 0 1 400.1 650.6 L584.1 645.5 A196 196 0 0 0 677.3 806.9 Z"/>
 <text class="w-num" x="552.2" y="771.5">5</text>
-<text class="w-lab"><textPath href="#wide-arc4" startOffset="50%">HOW YOU'LL BE SEEN</textPath></text>
+<text class="w-lab"><textPath href="#wide-arc4" startOffset="50%">POSITIONING</textPath></text>
 <path fill="#4A65C4" d="M400.1 629.4 A380 380 0 0 1 580.9 316.3 L677.3 473.1 A196 196 0 0 0 584.1 634.5 Z"/>
 <text class="w-num" x="552.2" y="508.5">6</text>
-<text class="w-lab"><textPath href="#wide-arc5" startOffset="50%">HOW IT SHOULD FEEL</textPath></text>
+<text class="w-lab"><textPath href="#wide-arc5" startOffset="50%">BRAND IDENTITY</textPath></text>
 <text class="w-in" x="780" y="606">YOU COME IN WITH</text>
 <text class="w-idea" x="780" y="674">an idea</text>
 <text class="w-out" x="780" y="128">AND YOU LEAVE WITH</text>
 <line class="w-lead" x1="780.0" y1="250.0" x2="780.0" y2="226.0"/>
-<text class="w-get" text-anchor="middle" x="780.0" y="182.0">Jobs to be done</text>
+<text class="w-get" text-anchor="middle" x="780.0" y="182.0">The job</text>
 <text class="w-sub" text-anchor="middle" x="780.0" y="212.0">and a first cut of who it's for, your ICP</text>
 <line class="w-lead" x1="1117.7" y1="445.0" x2="1138.5" y2="433.0"/>
 <text class="w-get" text-anchor="start" x="1150.7" y="428.0">Your real alternatives</text>
@@ -252,12 +253,12 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 <text class="w-sub" text-anchor="middle" x="780.0" y="1124.0">and the gap they leave</text>
 <line class="w-lead" x1="442.3" y1="835.0" x2="421.5" y2="847.0"/>
 <text class="w-get" text-anchor="end" x="409.3" y="856.0">Your positioning</text>
-<text class="w-sub" text-anchor="end" x="409.3" y="886.0">the category you compete in</text>
+<text class="w-sub" text-anchor="end" x="409.3" y="886.0">your category, and who you are against</text>
 <line class="w-lead" x1="442.3" y1="445.0" x2="421.5" y2="433.0"/>
-<text class="w-get" text-anchor="end" x="409.3" y="428.0">Your inspirations</text>
-<text class="w-sub" text-anchor="end" x="409.3" y="458.0">what it should feel like</text>
+<text class="w-get" text-anchor="end" x="409.3" y="428.0">Your name, voice and look</text>
+<text class="w-sub" text-anchor="end" x="409.3" y="458.0">ready for an AI to build from</text>
 </svg>
-<svg class="wheel wheel--small" viewBox="0 0 760 760" role="img" aria-label="A wheel. In the middle: you come in with an idea. Around it, six questions. Outside, what each one leaves you with: jobs to be done; your real alternatives; your customers' own words; your competitors; your positioning; your inspirations.">
+<svg class="wheel wheel--small" viewBox="0 0 760 760" role="img" aria-label="A wheel. In the middle: you come in with an idea. Around it, six steps. Outside, what each one leaves you with: the job; your real alternatives; your customers' own words; your competitors; your positioning; your name, voice and look.">
 <defs>
 <path id="small-arc0" d="M232.9 91.3 A324 324 0 0 1 527.1 91.3"/>
 <path id="small-arc1" d="M556.5 108.3 A324 324 0 0 1 703.6 363.0"/>
@@ -268,56 +269,58 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 </defs>
 <path fill="#16255F" d="M207.8 61.6 A362 362 0 0 1 552.2 61.6 L466.6 219.9 A182 182 0 0 0 293.4 219.9 Z"/>
 <text class="w-num" x="380.0" y="133.0">1</text>
-<text class="w-lab"><textPath href="#small-arc0" startOffset="50%">WHAT THEY WANT</textPath></text>
+<text class="w-lab"><textPath href="#small-arc0" startOffset="50%">JOBS TO BE DONE</textPath></text>
 <path fill="#1C3283" d="M569.7 71.7 A362 362 0 0 1 741.9 369.9 L561.9 374.9 A182 182 0 0 0 475.4 225.0 Z"/>
 <text class="w-num" x="593.9" y="256.5">2</text>
-<text class="w-lab"><textPath href="#small-arc1" startOffset="50%">WHAT THEY DO NOW</textPath></text>
+<text class="w-lab"><textPath href="#small-arc1" startOffset="50%">COMPETITIVE ALTERNATIVES</textPath></text>
 <path fill="#233C9B" d="M741.9 390.1 A362 362 0 0 1 569.7 688.3 L475.4 535.0 A182 182 0 0 0 561.9 385.1 Z"/>
 <text class="w-num" x="593.9" y="503.5">3</text>
-<text class="w-lab"><textPath href="#small-arc2" startOffset="50%">WHAT THEY SAY</textPath></text>
+<text class="w-lab"><textPath href="#small-arc2" startOffset="50%">VOICE OF THE CUSTOMER</textPath></text>
 <path fill="#2B44A4" d="M552.2 698.4 A362 362 0 0 1 207.8 698.4 L293.4 540.1 A182 182 0 0 0 466.6 540.1 Z"/>
 <text class="w-num" x="380.0" y="627.0">4</text>
-<text class="w-lab"><textPath href="#small-arc3" startOffset="50%">WHO ELSE IS THERE</textPath></text>
+<text class="w-lab"><textPath href="#small-arc3" startOffset="50%">COMPETITOR ANALYSIS</textPath></text>
 <path fill="#3A55B5" d="M190.3 688.3 A362 362 0 0 1 18.1 390.1 L198.1 385.1 A182 182 0 0 0 284.6 535.0 Z"/>
 <text class="w-num" x="166.1" y="503.5">5</text>
-<text class="w-lab"><textPath href="#small-arc4" startOffset="50%">HOW YOU'LL BE SEEN</textPath></text>
+<text class="w-lab"><textPath href="#small-arc4" startOffset="50%">POSITIONING</textPath></text>
 <path fill="#4A65C4" d="M18.1 369.9 A362 362 0 0 1 190.3 71.7 L284.6 225.0 A182 182 0 0 0 198.1 374.9 Z"/>
 <text class="w-num" x="166.1" y="256.5">6</text>
-<text class="w-lab"><textPath href="#small-arc5" startOffset="50%">HOW IT SHOULD FEEL</textPath></text>
+<text class="w-lab"><textPath href="#small-arc5" startOffset="50%">BRAND IDENTITY</textPath></text>
 <text class="w-in" x="380" y="346">YOU COME IN WITH</text>
 <text class="w-idea" x="380" y="414">an idea</text>
 </svg>
   </figure>
   <ul class="gets">
-    <li><b>Jobs to be done</b>, and a first cut of who it's for, your ICP</li>
+    <li><b>The job</b>, and a first cut of who it's for, your ICP</li>
     <li><b>Your real alternatives</b>, including doing nothing</li>
     <li><b>Your customers' own words</b>, real quotes, counted by person</li>
     <li><b>Your competitors</b>, and the gap they leave</li>
-    <li><b>Your positioning</b>, the category you compete in</li>
-    <li><b>Your inspirations</b>, what it should feel like</li>
+    <li><b>Your positioning</b>, your category, and who you are against</li>
+    <li><b>Your name, voice and look</b>, ready for an AI to build from</li>
   </ul>
 </section>
 
 <section id="questions">
-  <h2>The six questions</h2>
+  <h2>The six steps</h2>
   <p class="lead">The examples come from Wireside, an app I built that emails you when an event in your city fits your taste.</p>
 
   <div class="steps">
     <article class="step">
       <div class="step__n">1</div>
       <div>
-        <h3>What are people trying to do?</h3>
+        <h3>Jobs to be done</h3>
+        <p class="step__q">What are people trying to do?</p>
         <p class="step__why">Look for the task behind the feature they ask for.</p>
       </div>
       <div class="step__side">
-        <p><span class="tag">You get</span>Jobs to be done, and a first cut of your ICP</p>
+        <p><span class="tag">You get</span>The job, and a first cut of your ICP</p>
         <p><span class="tag">Example</span>Find what's on in my city that fits me, without having to go looking.</p>
       </div>
     </article>
     <article class="step">
       <div class="step__n">2</div>
       <div>
-        <h3>What do they do now?</h3>
+        <h3>Competitive alternatives</h3>
+        <p class="step__q">What do they do now?</p>
         <p class="step__why">Doing nothing counts, and so does asking a friend.</p>
       </div>
       <div class="step__side">
@@ -328,7 +331,8 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <article class="step">
       <div class="step__n">3</div>
       <div>
-        <h3>What do they say about it?</h3>
+        <h3>Voice of the customer</h3>
+        <p class="step__q">What do they say about it?</p>
         <p class="step__why">The AI reads reviews and forums for you, and brings back real quotes.</p>
       </div>
       <div class="step__side">
@@ -339,7 +343,8 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <article class="step">
       <div class="step__n">4</div>
       <div>
-        <h3>Who else is fixing it?</h3>
+        <h3>Competitor analysis</h3>
+        <p class="step__q">Which companies already do this?</p>
         <p class="step__why">Read what their users complain about.</p>
       </div>
       <div class="step__side">
@@ -350,22 +355,24 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <article class="step">
       <div class="step__n">5</div>
       <div>
-        <h3>What will people think you are?</h3>
+        <h3>Positioning</h3>
+        <p class="step__q">What will people think you are?</p>
         <p class="step__why">People decide in seconds what kind of thing you are, and judge you against it.</p>
       </div>
       <div class="step__side">
-        <p><span class="tag">You get</span>Your positioning</p>
+        <p><span class="tag">You get</span>Your category, your position, and who you are against</p>
         <p><span class="tag">Example</span>Set against finding things by luck, and kept away from "event app".</p>
       </div>
     </article>
     <article class="step">
       <div class="step__n">6</div>
       <div>
-        <h3>What should it feel like?</h3>
-        <p class="step__why">Name the products that inspire you, from anywhere, and the idea each one gives you. You take the idea and make your own version.</p>
+        <h3>Brand identity</h3>
+        <p class="step__q">What should it feel like?</p>
+        <p class="step__why">The name, the voice and the look. You take ideas from products you admire and make your own version.</p>
       </div>
       <div class="step__side">
-        <p><span class="tag">You get</span>Your inspirations</p>
+        <p><span class="tag">You get</span>Your name, a voice guide and a visual guide</p>
         <p><span class="tag">Example</span>A dictation app shows your speech as a ribbon, which gave us the idea of drawing your week as one line.</p>
       </div>
     </article>
@@ -381,39 +388,39 @@ footer p { max-width: 62em; margin: 0 0 8px; }
       <span class="tag">First sitting</span>
       <div class="leg__t">30<small>MIN</small></div>
       <h3>You talk</h3>
-      <p>It asks the first two questions, one at a time, and pushes back when you are vague.</p>
-    </div>
-    <div class="leg leg--ai">
-      <p>Then it goes off and reads reviews, forums and about ten products like yours.</p>
+      <p>Steps 1 and 2. It asks one question at a time and pushes back when you are vague.</p>
     </div>
     <div class="leg leg--you">
       <span class="tag">Second sitting</span>
       <div class="leg__t">30<small>MIN</small></div>
       <h3>You react</h3>
-      <p>It shows you what it found, and you tell it what is wrong.</p>
-    </div>
-    <div class="leg leg--ai">
-      <p>Then it drafts your page.</p>
+      <p>Steps 3 and 4. Before this one it reads reviews and forums and looks at about ten companies, then shows you what it found.</p>
     </div>
     <div class="leg leg--you">
       <span class="tag">Third sitting</span>
       <div class="leg__t">30<small>MIN</small></div>
-      <h3>You decide</h3>
-      <p>You settle the last two questions and it finishes the page.</p>
+      <h3>You choose</h3>
+      <p>Step 5. It brings two versions of your position, and you pick one and sharpen it.</p>
+    </div>
+    <div class="leg leg--you">
+      <span class="tag">Fourth sitting</span>
+      <div class="leg__t">30<small>MIN</small></div>
+      <h3>You pick</h3>
+      <p>Step 6. It brings a shortlist of names and two or three looks, and you pick the name, the voice and the look.</p>
     </div>
   </div>
   <p class="sum">You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.</p>
-  <p class="sum">When you finish, it plugs the page into your project, so every AI session that builds for you reads it first.</p>
+  <p class="sum">Everything is written into your project as you go, so every AI session that builds for you reads it first.</p>
 </section>
 
 <section id="behind">
   <h2>What is behind it</h2>
-  <p class="lead">The skill is the set of instructions the AI follows when it interviews you. Its six questions draw on 32 methods, most from published work and a few of my own.</p>
+  <p class="lead">The skill is the set of instructions the AI follows when it interviews you. Its six steps draw on published work and a few methods of my own. Each step has a folder on GitHub with the full knowledge behind it.</p>
   <div class="behind">
     <div class="bq">
       <div class="bq__n">1</div>
       <div>
-        <h3>What are people trying to do?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/1-jobs-to-be-done">Jobs to be done</a></h3>
         <ul>
           <li><span class="m">Jobs to be done</span><span class="src">Clayton Christensen, <i>Competing Against Luck</i>, 2016</span></li>
           <li><span class="m">The task, the feeling, and how they want to be seen</span><span class="src">Christensen and Bob Moesta</span></li>
@@ -427,7 +434,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">2</div>
       <div>
-        <h3>What do they do now?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/2-competitive-alternatives">Competitive alternatives</a></h3>
         <ul>
           <li><span class="m">Competitive alternatives</span><span class="src">April Dunford, <i>Obviously Awesome</i>, 2019</span></li>
           <li><span class="m">The habit that already fills the moment</span><span class="src">Wendy Wood, <i>Good Habits, Bad Habits</i>, 2019</span></li>
@@ -441,7 +448,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">3</div>
       <div>
-        <h3>What do they say about it?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/3-voice-of-the-customer">Voice of the customer</a></h3>
         <ul>
           <li><span class="m">Switch interviews and the four forces</span><span class="src">Bob Moesta and Greg Engle, <i>Demand-Side Sales 101</i>, 2020</span></li>
           <li><span class="m">Their word for it, set beside yours</span><span class="src">My own product marketing notes</span></li>
@@ -453,7 +460,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">4</div>
       <div>
-        <h3>Who else is fixing it?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/4-competitor-analysis">Competitor analysis</a></h3>
         <ul>
           <li><span class="m">Scoring rivals on what the buyer judges</span><span class="src">Maja Voje, <i>Go-To-Market Strategist</i>, 2023</span></li>
           <li><span class="m">What they all say, and what none of them says</span><span class="src">Rory Woodbridge, The Product Marketer, 2026</span></li>
@@ -466,7 +473,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">5</div>
       <div>
-        <h3>What will people think you are?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/5-positioning">Positioning</a></h3>
         <ul>
           <li><span class="m">The ladder in the mind</span><span class="src">Al Ries and Jack Trout, <i>Positioning</i>, 1981</span></li>
           <li><span class="m">The frame that makes your value obvious</span><span class="src">April Dunford, <i>Obviously Awesome</i>, 2019</span></li>
@@ -481,7 +488,7 @@ footer p { max-width: 62em; margin: 0 0 8px; }
     <div class="bq">
       <div class="bq__n">6</div>
       <div>
-        <h3>What should it feel like?</h3>
+        <h3><a href="https://github.com/linadebese/before-you-build/tree/main/skill/foundation/6-brand-identity">Brand identity</a></h3>
         <ul>
           <li><span class="m">Four dimensions of tone</span><span class="src">Kate Moran, Nielsen Norman Group, 2016</span></li>
           <li><span class="m">Collect widely, then make your own version</span><span class="src">Harry Dry</span></li>

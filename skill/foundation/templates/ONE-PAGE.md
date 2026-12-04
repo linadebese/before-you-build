@@ -14,9 +14,13 @@ Date:
 | What nobody does yet | | |
 | People will see us as | | |
 | We want to be seen as | | |
+| The position, in one sentence | | |
+| The promise we can keep this week | | |
 | What we are against (a habit or a situation) | | |
 | What we will not claim yet, and the number that would make it true | | |
-| It should feel like | | |
+| The name, and what was checked | | |
+| The voice (see `brand/voice.md`) | | |
+| The look (see `brand/visual.md`) | | |
 
 ## Not sure yet
 | What | Who finds out | By when |
