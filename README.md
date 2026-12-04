@@ -58,4 +58,8 @@ It was worked out on one product, Wireside, an app that emails you when an event
 
 Open `skill/foundation/SKILL.md` and follow it.
 
+## Licence
+
+Free to reuse and adapt with credit (CC BY 4.0). The name mark and the mountain artwork are not included. See [LICENSE.md](LICENSE.md).
+
 Lina Debese. The mountain is Nanda Devi, drawn from open elevation data.
