@@ -17,7 +17,7 @@ Building a product has to be intentional, or you end up with a sloppy one. This 
 | 3 | What do they say about it? | Your customers' own words, counted by person |
 | 4 | Who else is fixing it? | Your competitors, and the gap they leave |
 | 5 | What will people think you are? | Your positioning |
-| 6 | What should it feel like? | Your references |
+| 6 | What should it feel like? | Your inspirations |
 
 ## How it goes
 
@@ -44,7 +44,7 @@ The skill is a set of instructions the AI follows to interview you. It asks one 
 | 3 | Switch interviews and the four forces | Bob Moesta, *Demand-Side Sales 101*, 2020 |
 | 4 | A scan of about ten products, compared on what the job needs | Worked out while building Wireside |
 | 5 | Positioning and category | Al Ries and Jack Trout, *Positioning*, 1981. April Dunford. Lochhead, Ramadan and Maney, *Play Bigger*, 2016 |
-| 6 | Named references | Brand practice, and Anshu Chimala in Lenny's Newsletter, 2026 |
+| 6 | Named inspirations | Brand practice, and Anshu Chimala in Lenny's Newsletter, 2026 |
 
 It was worked out on one product, Wireside, an app that emails you when an event in your city fits your taste, and the examples were checked against that project's records. No other team has run it yet, so the 90 minutes is a plan.
 

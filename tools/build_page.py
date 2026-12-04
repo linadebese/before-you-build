@@ -79,7 +79,7 @@ GETS = [('Jobs to be done', "and a first cut of who it's for, your ICP"),
         ("Your customers' own words", 'real quotes, counted by person'),
         ('Your competitors', 'and the gap they leave'),
         ('Your positioning', 'the category you compete in'),
-        ('Your references', 'what it should feel like')]
+        ('Your inspirations', 'what it should feel like')]
 RAMP = ['#16255F', '#1C3283', '#233C9B', '#2B44A4', '#3A55B5', '#4A65C4']
 
 

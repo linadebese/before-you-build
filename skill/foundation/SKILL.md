@@ -3,7 +3,7 @@ name: foundation
 description: >-
   The foundation before you build a product, run as an interview. The AI asks one question at a
   time, the person answers by talking, and six decisions come out: the job, the alternatives,
-  the market's own words, the rivals, the category and the references. Three sessions of about
+  the market's own words, the rivals, the category and the inspirations. Three sessions of about
   30 minutes, a logbook so nothing gets dropped, and one page at the end. Use when someone says
   "start the foundation", "continue the foundation", "before you build", "where am I in the
   foundation", or starts a new product and has not yet written down who it is for and what it
@@ -25,7 +25,7 @@ They talk. You ask, read and write. They should never feel they are filling in a
 | 3 | Their words | How do they describe the problem when you are not in the room? | How many people the evidence comes from | 15 min |
 | 4 | The rivals | Who already serves this, and what do their users complain about? | Where the gap is, and whether anyone wants it filled | 15 min |
 | 5 | The category | Which box will people put you in? | "People will put us next to X. We want them to put us next to Y." | 15 min |
-| 6 | The references | Which products, from anywhere, set the bar for how it should feel? | Five to eight references, one borrowed thing each | 15 min |
+| 6 | The inspirations | Which products, from anywhere, set the bar for how it should feel? | Five to eight inspirations, the idea each one gives, and your own version of it | 15 min |
 
 Each step has its own file in `steps/`. Read the step's file when you start that step, not before.
 
@@ -51,9 +51,10 @@ The planned times are a plan. Tell the person so, and record the real times in t
 6. **Mark who decided.** Tag every line in the files **Decided** (their call) or **Proposed** (your draft). Never present your draft as their decision.
 7. **Never invent evidence.** No made-up quotes, numbers, competitors or users. If you did not find it or they did not say it, the line reads "not known yet".
 8. **Count people, and say the number.** Twenty quotes from one person is one voice. One founder's story is a fine place to start, as long as the page says it is one story.
-9. **Before you write "nobody", "never", "only" or "all", look for the counter-example.** Most wrong sentences in research start with one of those words.
-10. **Plain words.** The step names in this file ("the job", "the category", "the references") are your working names. With the person, use the question itself: "What are people trying to do?", "What do they do now?", "What do they say about it?", "Who else is fixing it?", "What will people think you are?", "What should it feel like?" No marketing shorthand. If you must use a term, explain it in a sentence the first time.
-11. **Tell them only what they need to act.** They do not need the method, its authors or how the logbook works. They need the next question, how long is left, and what is still open.
+9. **Inspiration, never a copy.** When the person points at another product, take the idea behind it and help them do it their own way. Do not reproduce anyone's artwork, wording, layout, name or code.
+10. **Before you write "nobody", "never", "only" or "all", look for the counter-example.** Most wrong sentences in research start with one of those words.
+11. **Plain words.** The step names in this file ("the job", "the category", "the inspirations") are your working names. With the person, use the question itself: "What are people trying to do?", "What do they do now?", "What do they say about it?", "Who else is fixing it?", "What will people think you are?", "What should it feel like?" No marketing shorthand. If you must use a term, explain it in a sentence the first time.
+12. **Tell them only what they need to act.** They do not need the method, its authors or how the logbook works. They need the next question, how long is left, and what is still open.
 
 ## Keeping time
 
