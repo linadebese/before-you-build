@@ -8,7 +8,8 @@ import json, random, os
 from PIL import Image, ImageDraw
 import numpy as np
 
-SRC = os.path.expanduser('~/Documents/CC Personal/field-notes-v2/mountains/nandadevi.png')
+# The source render is not in this repository. Point MOUNTAIN_RENDER at it to rebuild the images.
+SRC = os.environ.get('MOUNTAIN_RENDER', 'nandadevi.png')
 PEAK = (1164, 205)
 # camps in render coordinates; 3 to 6 sit on the real ridge line (y is set from the skyline)
 CAMPS = [(808, 815), (852, 665), (878, None), (975, None), (1042, None), (1110, None)]

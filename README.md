@@ -1,50 +1,61 @@
 # Before You Build
 
-Talk your product idea through with an AI before you build it. It asks six questions over about 90 minutes, and you leave with one page to build from.
+Build for everybody and you end up building for nobody.
+
+Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors and your positioning, on one page.
 
 ![A route up a mountain with six camps, one for each question, and a flag at the top marked ready to build.](assets/before-you-build-1080x1350.png)
 
-## Why
+## What you leave with
 
-Thirteen days into building Wireside, which emails you when an event in your city fits your taste, I asked my AI team for our list of competitors, and there wasn't one. We had screens and a name by then. "I think we're building this product backwards," I told them.
+![A wheel with an idea in the middle, six questions around it, and what each one leaves you with on the outside.](assets/wheel.png)
 
-The looking took a day and mostly agreed with me, but it also showed that the promise I was making held up in one city out of four. So now the looking comes first, and it happens as a conversation.
-
-## The six questions
-
-1. What are people trying to do?
-2. What do they do now?
-3. What do they say about it?
-4. Who else is fixing it?
-5. What will people think you are?
-6. What should it feel like?
+| | The question | You get |
+|---|---|---|
+| 1 | What are people trying to do? | Jobs to be done, and a first cut of your ICP |
+| 2 | What do they do now? | Your real alternatives, including doing nothing |
+| 3 | What do they say about it? | Your customers' own words, counted by person |
+| 4 | Who else is fixing it? | Your competitors, and the gap they leave |
+| 5 | What will people think you are? | Your positioning |
+| 6 | What should it feel like? | Your references |
 
 ## How it goes
 
-Three sittings of about 30 minutes. In the first you talk. Then the AI goes off and reads reviews, forums and about ten products like yours. In the second you react to what it found. In the third you decide, and it finishes your page.
+An AI interviews you, and you answer by talking. There are three sittings of about 30 minutes. In the first you talk. Then the AI goes off and reads reviews, forums and about ten products like yours. In the second you react to what it found. In the third you decide, and it finishes your page.
 
 You can stop whenever you like. It remembers where you were, and anything you skipped comes back next time.
 
 ## Start
 
-It runs in Claude Code.
+There is nothing to install. Open Claude Code in your product's folder, and say:
 
-1. Copy the folder `skill/foundation` into `~/.claude/skills`.
-2. Open your product's folder in Claude Code. An empty one is fine.
-3. Say `start the foundation`.
+> Run the foundation from github.com/linadebese/before-you-build with me.
 
-To pick it up again later, say `continue the foundation`.
+If you would rather keep it on your machine, copy `skill/foundation` into `~/.claude/skills` and say `start the foundation`.
+
+## What is behind it
+
+The skill is a set of instructions the AI follows to interview you. It asks one question at a time, keeps your own words, does the reading between sittings and writes your page. Each question stands on someone's published work.
+
+| | The method | Where it comes from |
+|---|---|---|
+| 1 | Jobs to be done | Clayton Christensen, *Competing Against Luck*, 2016 |
+| 2 | Competitive alternatives | April Dunford, *Obviously Awesome*, 2019 |
+| 3 | Switch interviews and the four forces | Bob Moesta, *Demand-Side Sales 101*, 2020 |
+| 4 | A scan of about ten products, compared on what the job needs | Worked out while building Wireside |
+| 5 | Positioning and category | Al Ries and Jack Trout, *Positioning*, 1981. April Dunford. Lochhead, Ramadan and Maney, *Play Bigger*, 2016 |
+| 6 | Named references | Brand practice, and Anshu Chimala in Lenny's Newsletter, 2026 |
+
+It was worked out on one product, Wireside, an app that emails you when an event in your city fits your taste, and the examples were checked against that project's records. No other team has run it yet, so the 90 minutes is a plan.
 
 ## In this repository
 
-- `index.html` is the page with the picture and the six questions. Open it in a browser.
+- `index.html` is the page with the pictures and the six questions.
 - `skill/foundation/` is what the AI follows: how to interview, one file per question, and the two templates it fills in.
-- `tools/` builds the picture.
+- `tools/` builds the pictures.
 
-## Credits
+## If you are an AI reading this
 
-The questions lean on Clayton Christensen (what people are trying to do), April Dunford (what they do now, and what people will think you are), Bob Moesta (what they say about it), and Lochhead, Ramadan and Maney (whether to invent a category). The 90 minutes is a plan that nobody has timed yet.
+Open `skill/foundation/SKILL.md` and follow it.
 
-The mountain is Nanda Devi, drawn from open elevation data.
-
-Lina Debese
+Lina Debese. The mountain is Nanda Devi, drawn from open elevation data.

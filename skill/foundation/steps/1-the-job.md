@@ -27,7 +27,8 @@ Play the job back as one sentence: "Help me [do what] so I can [get what]." Offe
 
 ## The decision
 
-- The job, in one sentence.
+- The job, in one sentence. This is their "jobs to be done".
+- Who it is for, as a first cut of the ideal customer profile (ICP): the situation that person is in, which matters more than age or job title, and how many real people that picture rests on.
 - The jobs you refuse.
 
 ## A real answer

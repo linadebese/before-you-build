@@ -69,15 +69,73 @@ def figure(name, title_block, k):
     return '\n'.join(out)
 
 
-SAY = ['Talk your idea through with an AI first.', 'It asks six questions over about 90 minutes,',
-       'and you leave with one page to build from.']
-wide_title = ('<text class="ttl" x="112" y="205">Before</text><text class="ttl" x="112" y="300">you build</text>'
-              + ''.join(f'<text class="say" x="120" y="{358 + 32 * i}">{s}</text>' for i, s in enumerate(SAY)))
-tall_title = ('<text class="ttl" x="100" y="216">Before</text><text class="ttl" x="100" y="336">you build</text>'
-              + ''.join(f'<text class="say" x="108" y="{402 + 36 * i}">{s}</text>' for i, s in enumerate(SAY)))
+wide_title = '<text class="ttl" x="112" y="232">Before</text><text class="ttl" x="112" y="350">you build</text>'
+tall_title = '<text class="ttl" x="100" y="262">Before</text><text class="ttl" x="100" y="398">you build</text>'
+
+# ---------- the wheel: an idea in the middle, six questions around it, what you leave with outside
+import math
+GETS = [('Jobs to be done', "and a first cut of who it's for, your ICP"),
+        ('Your real alternatives', 'including doing nothing'),
+        ("Your customers' own words", 'real quotes, counted by person'),
+        ('Your competitors', 'and the gap they leave'),
+        ('Your positioning', 'the category you compete in'),
+        ('Your references', 'what it should feel like')]
+RAMP = ['#16255F', '#1C3283', '#233C9B', '#2B44A4', '#3A55B5', '#4A65C4']
+
+
+def pt(cx, cy, r, deg):
+    a = math.radians(deg)
+    return cx + r * math.sin(a), cy - r * math.cos(a)
+
+
+def wheel(name, W, H, cx, cy, rin, rout, outer):
+    o = [f'<svg class="wheel wheel--{name}" viewBox="0 0 {W} {H}" role="img" aria-label="A wheel. In the middle: '
+         f'you come in with an idea. Around it, six questions. Outside, what each one leaves you with: '
+         f'{"; ".join(g[0].lower() for g in GETS)}.">', '<defs>']
+    rl = rout - 38  # baseline band for the curved labels
+    for i in range(6):
+        a1, a2 = i * 60 - 27, i * 60 + 27
+        if i in (0, 1, 5):
+            (x1, y1), (x2, y2) = pt(cx, cy, rl, a1), pt(cx, cy, rl, a2)
+            o.append(f'<path id="{name}-arc{i}" d="M{x1:.1f} {y1:.1f} A{rl} {rl} 0 0 1 {x2:.1f} {y2:.1f}"/>')
+        else:
+            r2 = rl + 15
+            (x1, y1), (x2, y2) = pt(cx, cy, r2, a2), pt(cx, cy, r2, a1)
+            o.append(f'<path id="{name}-arc{i}" d="M{x1:.1f} {y1:.1f} A{r2} {r2} 0 0 0 {x2:.1f} {y2:.1f}"/>')
+    o.append('</defs>')
+    for i in range(6):
+        a1, a2 = i * 60 - 28.4, i * 60 + 28.4
+        (ox1, oy1), (ox2, oy2) = pt(cx, cy, rout, a1), pt(cx, cy, rout, a2)
+        (ix1, iy1), (ix2, iy2) = pt(cx, cy, rin, a1), pt(cx, cy, rin, a2)
+        o.append(f'<path fill="{RAMP[i]}" d="M{ox1:.1f} {oy1:.1f} A{rout} {rout} 0 0 1 {ox2:.1f} {oy2:.1f} '
+                 f'L{ix2:.1f} {iy2:.1f} A{rin} {rin} 0 0 0 {ix1:.1f} {iy1:.1f} Z"/>')
+        nx, ny = pt(cx, cy, (rin + rl) / 2 - 6, i * 60)
+        o.append(f'<text class="w-num" x="{nx:.1f}" y="{ny:.1f}">{i + 1}</text>')
+        o.append(f'<text class="w-lab"><textPath href="#{name}-arc{i}" startOffset="50%">{STEPS[i].upper()}</textPath></text>')
+    o.append(f'<text class="w-in" x="{cx}" y="{cy - 34}">YOU COME IN WITH</text>')
+    o.append(f'<text class="w-idea" x="{cx}" y="{cy + 34}">an idea</text>')
+    if outer:
+        o.append(f'<text class="w-out" x="{cx}" y="{cy - rout - 132}">AND YOU LEAVE WITH</text>')
+        for i, (big, small) in enumerate(GETS):
+            (lx1, ly1), (lx2, ly2) = pt(cx, cy, rout + 10, i * 60), pt(cx, cy, rout + 34, i * 60)
+            o.append(f'<line class="w-lead" x1="{lx1:.1f}" y1="{ly1:.1f}" x2="{lx2:.1f}" y2="{ly2:.1f}"/>')
+            if i == 0:
+                x, y, anc = cx, cy - rout - 78, 'middle'
+            elif i == 3:
+                x, y, anc = cx, cy + rout + 74, 'middle'
+            else:
+                px, py = pt(cx, cy, rout + 48, i * 60)
+                x, y, anc = px, py + 2, ('start' if i in (1, 2) else 'end')
+            o.append(f'<text class="w-get" text-anchor="{anc}" x="{x:.1f}" y="{y:.1f}">{big}</text>')
+            o.append(f'<text class="w-sub" text-anchor="{anc}" x="{x:.1f}" y="{y + 30:.1f}">{small}</text>')
+    o.append('</svg>')
+    return '\n'.join(o)
+
 
 html = open(os.path.join(HERE, 'page.template.html')).read()
 html = html.replace('<!--ROUTE_WIDE-->', figure('wide', wide_title, 1.0))
 html = html.replace('<!--ROUTE_TALL-->', figure('tall', tall_title, 1.75))
+html = html.replace('<!--WHEEL_WIDE-->', wheel('wide', 1560, 1240, 780, 640, 196, 380, True))
+html = html.replace('<!--WHEEL_SMALL-->', wheel('small', 760, 760, 380, 380, 182, 362, False))
 open(os.path.join(ROOT, 'index.html'), 'w').write(html)
 print('index.html', len(html) // 1024, 'KB')

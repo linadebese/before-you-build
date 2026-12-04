@@ -85,6 +85,10 @@ foundation/research/rivals.md  step 4: one card per rival
 foundation/ONE-PAGE.md         the summit: the page they build from (from templates/ONE-PAGE.md)
 ```
 
+## If you were sent here by a link
+
+Someone may say "run the foundation from github.com/linadebese/before-you-build with me" without having installed anything. That works. Read this file and the files under `steps/` and `templates/` from the repository, then run the foundation exactly as written, writing their files into the folder they are working in.
+
 ## Starting
 
 When they say "start the foundation":
