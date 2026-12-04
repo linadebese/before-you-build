@@ -35,6 +35,24 @@ Offer the sentence: "People will put us next to X. We want them to put us next t
 
 Wireside's pitch was framed "against finding things by luck in feeds and groups, never against event apps". Its big claim was "the small things". When the team counted its own events, the claim held in one city of four, so the rule became: do not say it for the other three. Its files show no test of the frame with real people, which is why this step now asks for one.
 
+## If there is time, also check
+
+- **The one-sentence test.** "For [who], who [need], [product] is a [category] that [benefit], unlike [a real alternative]." If it needs an "and", they have not chosen. "Unlike" must name something real from question 2.
+- **Only.** "Our ___ is the only ___ that ___." Put the two biggest rivals' names in. If the sentence still holds, it is not yet theirs.
+- **Which kind of enemy?** A way of doing things, a belief, or a company. It has to be real, with evidence they can point to.
+- **Five seconds.** Show the one-line description to a stranger for five seconds, then ask what it does, who it is for and why they should care. Two answers out of three is a pass.
+
+## Built on
+
+- The ladder in the mind: Al Ries and Jack Trout, *Positioning* (1981).
+- The frame that makes your value obvious: April Dunford, *Obviously Awesome* (2019).
+- The positioning sentence: Geoffrey Moore, *Crossing the Chasm* (1991).
+- Onlyness: Marty Neumeier, *Zag* (2006).
+- Three kinds of enemy: Harry Dry, Exit Five talk (2025).
+- Create a category or play in one, and the unprompted test: Ramadan, Peterson, Lochhead and Maney, *Play Bigger* (2016).
+- The five-second test: Anthony Pierri and Robert Kaminski, Fletch PMM.
+- Checking the claim against your own product's numbers: learned on Wireside.
+
 ## Write
 
 In `answers.md` under "5. The category", and the same lines into the draft of `ONE-PAGE.md`. Update the logbook.

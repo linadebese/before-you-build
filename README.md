@@ -35,16 +35,57 @@ If you would rather keep it on your machine, copy `skill/foundation` into `~/.cl
 
 ## What is behind it
 
-The skill is a set of instructions the AI follows to interview you. It asks one question at a time, keeps your own words, does the reading between sittings and writes your page. Each question stands on someone's published work.
+The skill is the set of instructions the AI follows when it interviews you. Its six questions draw on 32 methods, most from published work and a few of my own.
 
-| | The method | Where it comes from |
-|---|---|---|
-| 1 | Jobs to be done | Clayton Christensen, *Competing Against Luck*, 2016 |
-| 2 | Competitive alternatives | April Dunford, *Obviously Awesome*, 2019 |
-| 3 | Switch interviews and the four forces | Bob Moesta, *Demand-Side Sales 101*, 2020 |
-| 4 | A scan of about ten products, compared on what the job needs | Worked out while building Wireside |
-| 5 | Positioning and category | Al Ries and Jack Trout, *Positioning*, 1981. April Dunford. Lochhead, Ramadan and Maney, *Play Bigger*, 2016 |
-| 6 | Named inspirations | Brand practice, and Anshu Chimala in Lenny's Newsletter, 2026 |
+**1. What are people trying to do?**
+
+- Jobs to be done: Clayton Christensen, *Competing Against Luck*, 2016
+- The task, the feeling, and how they want to be seen: Christensen and Bob Moesta
+- What changed just before they went looking: Adele Revella, *Buyer Personas*, 2015
+- Who it is for, written as a situation: Jenni Romaniuk, *Better Brand Health*, 2023
+- Name ten real people: Bill Aulet, *Disciplined Entrepreneurship*. Geoffrey Moore, *Crossing the Chasm*, 1991
+- How often it happens: Ant Murphy, PBL Newsletter, 2026
+
+**2. What do they do now?**
+
+- Competitive alternatives: April Dunford, *Obviously Awesome*, 2019
+- The habit that already fills the moment: Wendy Wood, *Good Habits, Bad Habits*, 2019
+- The cost of doing nothing: Peterson, Riesterer, Smith and Geoffrion, *The Three Value Conversations*, 2015
+- Their last 24 hours: Gary Dietz, PMM Jam
+- What the patched-together version costs: Jason Oakley, Productive PMM, 2026
+- "I could do this myself with an AI": Kyle Poyar, Growth Unhinged, 2026
+
+**3. What do they say about it?**
+
+- Switch interviews and the four forces: Bob Moesta and Greg Engle, *Demand-Side Sales 101*, 2020
+- Their word for it, set beside yours: My own product marketing notes
+- Whole sentences over labels: Jenni Romaniuk
+- What people did, over what they say they would do: My own interview rule
+
+**4. Who else is fixing it?**
+
+- Scoring rivals on what the buyer judges: Maja Voje, *Go-To-Market Strategist*, 2023
+- What they all say, and what none of them says: Rory Woodbridge, The Product Marketer, 2026
+- The doubt your strength creates: Kevin Lane Keller
+- The logo swap test: My own brand teardown method
+- Comparing on what the job needs: Worked out on Wireside
+
+**5. What will people think you are?**
+
+- The ladder in the mind: Al Ries and Jack Trout, *Positioning*, 1981
+- The frame that makes your value obvious: April Dunford, *Obviously Awesome*, 2019
+- The positioning sentence: Geoffrey Moore, *Crossing the Chasm*, 1991
+- Onlyness: Marty Neumeier, *Zag*, 2006
+- Three kinds of enemy: Harry Dry, Exit Five, 2025
+- Create a category, or play in one: Ramadan, Peterson, Lochhead and Maney, *Play Bigger*, 2016
+- The five-second test: Anthony Pierri and Robert Kaminski, Fletch PMM
+
+**6. What should it feel like?**
+
+- Four dimensions of tone: Kate Moran, Nielsen Norman Group, 2016
+- Collect widely, then make your own version: Harry Dry
+- Naming exact inspirations for an AI builder: Anshu Chimala, Lenny's Newsletter, 2026
+- Numbers over adjectives, and written refusals: My own brand notes
 
 ## In this repository
 

@@ -34,6 +34,21 @@ Offer the list back as a table: the inspiration, its field, the idea behind it, 
 
 Wireside's founder named four inspirations, and only two were event products. A voice dictation app shows your speech as a ribbon across the page, and that gave Wireside the idea of drawing the user's week as one line. The lesson came the hard way: the inspirations were used for a little while and then dropped, and her verdict on the page that followed was "It feels like a robot has built it." The fix was the second line of the decision above.
 
+## If there is time, also check
+
+- **Four numbers for the voice.** Where does it sit from formal to casual, serious to funny, respectful to irreverent, and matter-of-fact to enthusiastic? Then the places it will never go.
+- **Collect, then ask what your version is.** Look widely, across other fields, and for each thing that works ask what their own version would be.
+- **Numbers, never adjectives.** "Warm and friendly" cannot be built. A colour, a type size, a sentence length can.
+- **Write the refusals too.** What it will never look or sound like is half the brief.
+- **Will it survive a change of plan?** "If you changed what this does next year, would the look and the voice still fit?"
+
+## Built on
+
+- Four dimensions of tone: Kate Moran, Nielsen Norman Group (2016).
+- Collect widely, then make your own version: Harry Dry.
+- Naming exact references so an AI builder does not slide to the average: Anshu Chimala, Lenny's Newsletter (2026).
+- Numbers over adjectives, written refusals, and a look that survives a pivot: Lina Debese's own brand notes and her brand-zero flow.
+
 ## Write
 
 In `answers.md` under "6. The inspirations", and into `ONE-PAGE.md`. Update the logbook, then go to "Finishing" in SKILL.md.

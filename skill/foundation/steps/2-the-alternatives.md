@@ -33,6 +33,22 @@ Offer the list back as a table, in order of real use, and name the one their pro
 
 Wireside's table had ten event platforms on it. The top row was: "Nothing. The week goes by." The second was Instagram, where the founder found events "by chance". The product's real rival was luck.
 
+## If there is time, also check
+
+- **Their yesterday.** "Walk me through their day yesterday, up to the moment this came up." The workarounds show up on the way.
+- **What fills the moment now?** For a consumer product the rival is whatever habit already sits in that slot of the day.
+- **The cost of doing nothing.** "What does it cost them each month to leave it as it is?"
+- **The patched-together version.** "What do they pay today, in money and hours, for the tools and tricks they have stitched together?"
+
+## Built on
+
+- Competitive alternatives: April Dunford, *Obviously Awesome* (2019).
+- Habit slots: Wendy Wood, *Good Habits, Bad Habits* (2019).
+- The cost of doing nothing: Peterson, Riesterer, Smith and Geoffrion, *The Three Value Conversations* (2015), written for business buyers.
+- The last 24 hours: Gary Dietz, PMM Jam seminar.
+- What the patched-together version costs: Jason Oakley, Productive PMM (2026).
+- "I could do this myself with an AI" as a rival: Kyle Poyar, Growth Unhinged (2026).
+
 ## Write
 
 In `answers.md` under "2. The alternatives": the table (what they do instead, how often and how you know, why it half works, where it fails, what we must beat it on). Update the logbook, and end session 1: say what you will read before session 2 and roughly how long that takes.

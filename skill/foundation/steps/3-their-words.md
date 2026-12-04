@@ -35,6 +35,21 @@ Sort the quotes by what pushed people to act, what pulled them toward something 
 
 Wireside found 27 app reviews and 20 public comments. One stranger named the job unprompted: "nice pop-ups just when you think you have nothing to do there's an event somewhere". But nobody described missing an event, which was the founder's own trigger. The file said so: still one person's story.
 
+## If there is time, also check
+
+- **Their word for it.** Build a small dictionary: their word on the left, your word on the right. Their word for the problem is almost never your category's name.
+- **Whole sentences.** Keep the full phrase a person wrote. A label like "time pressure" has already thrown away the useful part.
+- **What happened, never what they would do.** Only count things people did or said about a real event. "Would you use this?" answers are worth nothing.
+- **You cannot do the talking for them.** An AI can write up what people say. It cannot get them to say the truth. The first five conversations are the founder's own.
+
+## Built on
+
+- Switch interviews and the four forces: Bob Moesta and Greg Engle, *Demand-Side Sales 101* (2020).
+- Collecting people's own words from public places, tagging them and building the dictionary: the buyer language harvest in Lina Debese's own product marketing notes.
+- Whole phrases over labels: Jenni Romaniuk's work on category entry points.
+- Questions about what people did, never how something felt: Lina Debese's own interview rule, from her brand-zero flow.
+- What people did counts for more than what they say they would do: her consumer research notes.
+
 ## Write
 
 `research/words.md` holds the quotes. In `answers.md` under "3. Their words": the count of people, the four forces with a quote each, what nobody said, and who will talk to whom by when. Update the logbook.

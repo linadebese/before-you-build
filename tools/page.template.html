@@ -134,12 +134,14 @@ p { max-width: 36em; }
 .wheel--small .w-lab { font-size: 20px; letter-spacing: .1em; }
 .wheel--small .w-in { font-size: 15px; }
 .wheel--small .w-idea { font-size: 72px; }
-.behind { margin-top: 36px; overflow-x: auto; }
-.behind table { border-collapse: collapse; width: 100%; max-width: 900px; min-width: 520px; font-size: 19px; line-height: 1.35; }
-.behind th { font-family: var(--caps); font-weight: 500; font-size: 11.5px; letter-spacing: .18em; text-transform: uppercase; color: var(--stone); text-align: left; padding: 0 20px 10px 0; }
-.behind td { padding: 14px 20px 14px 0; border-top: 1px solid var(--rule); vertical-align: baseline; }
-.behind .bn { font-weight: 300; font-size: 30px; color: var(--sky); width: 44px; }
-.behind .src { color: var(--stone); font-size: 17px; }
+.behind { margin-top: 44px; border-bottom: 1px solid var(--rule); }
+.bq { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 8px 40px; padding: 30px 0 34px; border-top: 1px solid var(--rule); }
+.bq__n { font-weight: 300; font-size: 92px; line-height: .86; letter-spacing: -0.04em; color: var(--sky); }
+.bq h3 { font-weight: 400; font-size: 28px; line-height: 1.12; letter-spacing: -0.015em; margin: 6px 0 14px; }
+.bq ul { list-style: none; margin: 0; padding: 0; }
+.bq li { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 4px 28px; padding: 9px 0; border-top: 1px solid var(--rule); font-size: 18px; line-height: 1.35; }
+.bq .src { color: var(--stone); font-size: 16.5px; }
+@media (max-width: 820px) { .bq { grid-template-columns: 64px minmax(0, 1fr); gap: 6px 18px; } .bq__n { font-size: 60px; } .bq li { grid-template-columns: 1fr; gap: 1px; } }
 .paste { margin: 22px 0 0; padding: 22px 26px; background: var(--sky); color: var(--snow); font-size: clamp(19px, 2.2vw, 25px); line-height: 1.3; max-width: 30em; }
 footer { max-width: 1120px; margin: 0 auto; padding: 28px clamp(20px, 5vw, 56px) 64px; border-top: 1px solid var(--rule); font-size: 15px; line-height: 1.5; color: var(--stone); }
 footer p { max-width: 62em; margin: 0 0 8px; }
@@ -286,19 +288,88 @@ footer p { max-width: 62em; margin: 0 0 8px; }
 
 <section id="behind">
   <h2>What is behind it</h2>
-  <p class="lead">The skill is a set of instructions the AI follows to interview you. It asks one question at a time, keeps your own words, does the reading between sittings and writes your page. Each question stands on someone's published work.</p>
+  <p class="lead">The skill is the set of instructions the AI follows when it interviews you. Its six questions draw on 32 methods, most from published work and a few of my own.</p>
   <div class="behind">
-    <table>
-      <thead><tr><th></th><th>The method</th><th>Where it comes from</th></tr></thead>
-      <tbody>
-      <tr><td class="bn">1</td><td>Jobs to be done</td><td class="src">Clayton Christensen, <i>Competing Against Luck</i>, 2016</td></tr>
-      <tr><td class="bn">2</td><td>Competitive alternatives</td><td class="src">April Dunford, <i>Obviously Awesome</i>, 2019</td></tr>
-      <tr><td class="bn">3</td><td>Switch interviews and the four forces</td><td class="src">Bob Moesta, <i>Demand-Side Sales 101</i>, 2020</td></tr>
-      <tr><td class="bn">4</td><td>A scan of about ten products, compared on what the job needs</td><td class="src">Worked out while building Wireside</td></tr>
-      <tr><td class="bn">5</td><td>Positioning and category</td><td class="src">Al Ries and Jack Trout, <i>Positioning</i>, 1981. April Dunford. Lochhead, Ramadan and Maney, <i>Play Bigger</i>, 2016</td></tr>
-      <tr><td class="bn">6</td><td>Named inspirations</td><td class="src">Brand practice, and Anshu Chimala in Lenny's Newsletter, 2026</td></tr>
-      </tbody>
-    </table>
+    <div class="bq">
+      <div class="bq__n">1</div>
+      <div>
+        <h3>What are people trying to do?</h3>
+        <ul>
+          <li><span class="m">Jobs to be done</span><span class="src">Clayton Christensen, <i>Competing Against Luck</i>, 2016</span></li>
+          <li><span class="m">The task, the feeling, and how they want to be seen</span><span class="src">Christensen and Bob Moesta</span></li>
+          <li><span class="m">What changed just before they went looking</span><span class="src">Adele Revella, <i>Buyer Personas</i>, 2015</span></li>
+          <li><span class="m">Who it is for, written as a situation</span><span class="src">Jenni Romaniuk, <i>Better Brand Health</i>, 2023</span></li>
+          <li><span class="m">Name ten real people</span><span class="src">Bill Aulet, <i>Disciplined Entrepreneurship</i>. Geoffrey Moore, <i>Crossing the Chasm</i>, 1991</span></li>
+          <li><span class="m">How often it happens</span><span class="src">Ant Murphy, PBL Newsletter, 2026</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bq">
+      <div class="bq__n">2</div>
+      <div>
+        <h3>What do they do now?</h3>
+        <ul>
+          <li><span class="m">Competitive alternatives</span><span class="src">April Dunford, <i>Obviously Awesome</i>, 2019</span></li>
+          <li><span class="m">The habit that already fills the moment</span><span class="src">Wendy Wood, <i>Good Habits, Bad Habits</i>, 2019</span></li>
+          <li><span class="m">The cost of doing nothing</span><span class="src">Peterson, Riesterer, Smith and Geoffrion, <i>The Three Value Conversations</i>, 2015</span></li>
+          <li><span class="m">Their last 24 hours</span><span class="src">Gary Dietz, PMM Jam</span></li>
+          <li><span class="m">What the patched-together version costs</span><span class="src">Jason Oakley, Productive PMM, 2026</span></li>
+          <li><span class="m">"I could do this myself with an AI"</span><span class="src">Kyle Poyar, Growth Unhinged, 2026</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bq">
+      <div class="bq__n">3</div>
+      <div>
+        <h3>What do they say about it?</h3>
+        <ul>
+          <li><span class="m">Switch interviews and the four forces</span><span class="src">Bob Moesta and Greg Engle, <i>Demand-Side Sales 101</i>, 2020</span></li>
+          <li><span class="m">Their word for it, set beside yours</span><span class="src">My own product marketing notes</span></li>
+          <li><span class="m">Whole sentences over labels</span><span class="src">Jenni Romaniuk</span></li>
+          <li><span class="m">What people did, over what they say they would do</span><span class="src">My own interview rule</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bq">
+      <div class="bq__n">4</div>
+      <div>
+        <h3>Who else is fixing it?</h3>
+        <ul>
+          <li><span class="m">Scoring rivals on what the buyer judges</span><span class="src">Maja Voje, <i>Go-To-Market Strategist</i>, 2023</span></li>
+          <li><span class="m">What they all say, and what none of them says</span><span class="src">Rory Woodbridge, The Product Marketer, 2026</span></li>
+          <li><span class="m">The doubt your strength creates</span><span class="src">Kevin Lane Keller</span></li>
+          <li><span class="m">The logo swap test</span><span class="src">My own brand teardown method</span></li>
+          <li><span class="m">Comparing on what the job needs</span><span class="src">Worked out on Wireside</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bq">
+      <div class="bq__n">5</div>
+      <div>
+        <h3>What will people think you are?</h3>
+        <ul>
+          <li><span class="m">The ladder in the mind</span><span class="src">Al Ries and Jack Trout, <i>Positioning</i>, 1981</span></li>
+          <li><span class="m">The frame that makes your value obvious</span><span class="src">April Dunford, <i>Obviously Awesome</i>, 2019</span></li>
+          <li><span class="m">The positioning sentence</span><span class="src">Geoffrey Moore, <i>Crossing the Chasm</i>, 1991</span></li>
+          <li><span class="m">Onlyness</span><span class="src">Marty Neumeier, <i>Zag</i>, 2006</span></li>
+          <li><span class="m">Three kinds of enemy</span><span class="src">Harry Dry, Exit Five, 2025</span></li>
+          <li><span class="m">Create a category, or play in one</span><span class="src">Ramadan, Peterson, Lochhead and Maney, <i>Play Bigger</i>, 2016</span></li>
+          <li><span class="m">The five-second test</span><span class="src">Anthony Pierri and Robert Kaminski, Fletch PMM</span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="bq">
+      <div class="bq__n">6</div>
+      <div>
+        <h3>What should it feel like?</h3>
+        <ul>
+          <li><span class="m">Four dimensions of tone</span><span class="src">Kate Moran, Nielsen Norman Group, 2016</span></li>
+          <li><span class="m">Collect widely, then make your own version</span><span class="src">Harry Dry</span></li>
+          <li><span class="m">Naming exact inspirations for an AI builder</span><span class="src">Anshu Chimala, Lenny's Newsletter, 2026</span></li>
+          <li><span class="m">Numbers over adjectives, and written refusals</span><span class="src">My own brand notes</span></li>
+        </ul>
+      </div>
+    </div>
   </div>
 </section>
 

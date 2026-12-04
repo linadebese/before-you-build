@@ -9,7 +9,7 @@
 1. "Think of one real person who has this problem. It can be you. Tell me about the last time it happened. What were they trying to get done?"
 2. "What did they do about it that day?"
 3. "What would have made them say 'that's sorted'?"
-4. "How did they want to feel once it was sorted? And how did they want to look to other people?"
+4. "What did it cost them, or how did it make them look to other people, when it went wrong?"
 5. "Who else has this, as far as you know? How do you know?"
 6. "What will people expect your product to do that you are not going to do?"
 
@@ -34,6 +34,22 @@ Play the job back as one sentence: "Help me [do what] so I can [get what]." Offe
 ## A real answer
 
 Wireside, an events product. The team drafted the job from the founder's own story as: "When I live in a city and I'm into many things, help me find out about what's on that fits me, without having to go looking, so I actually go." That sentence is a draft, marked Proposed, and was never her own words. Who has it was written honestly beside it: the founder's story, and no second voice yet.
+
+## If there is time, also check
+
+- **What changed?** "What happened just before they went looking for a fix?" A dated event beats a description of the person.
+- **A situation, in their words.** Write who it is for as a moment ("when I've just moved to a city and my evenings are empty"), never as an age or a job title. If the line starts with a benefit, rewrite it.
+- **Name ten.** "Name ten real people in that situation whom you could message this week." If they cannot, the picture is too abstract.
+- **How often?** "How often does this happen to one person, and what would they give up to have it gone?" A real problem that comes up twice a year is hard to build on.
+
+## Built on
+
+- Jobs to be done: Clayton Christensen, *Competing Against Luck* (2016).
+- The task, the feeling and how they want to be seen: Christensen and Bob Moesta.
+- The trigger, "what changed": Adele Revella, *Buyer Personas* (2015).
+- Situations in the buyer's own words (category entry points): Jenni Romaniuk, *Better Brand Health* (2023).
+- Name ten people: Bill Aulet, *Disciplined Entrepreneurship*, and Geoffrey Moore, *Crossing the Chasm* (1991).
+- How often it happens: Ant Murphy, PBL Newsletter (2026).
 
 ## Write
 
