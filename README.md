@@ -4,7 +4,11 @@
 
 Build for everybody and you end up building for nobody.
 
-Building a product has to be intentional, or you end up with a sloppy one. This is the foundation to lay before you start investing in building anything. You come in with only an idea, and you leave with your ICP, your jobs to be done, your competitors, your positioning and your brand identity, written into your project.
+Any AI can make your first product in as little as 30 minutes, and if nobody has told it who the product is for, it makes the most average and dull version it can. AI slop, if you will.
+
+I built this toolkit for solo builders who want to push for the maximum quality and think about all aspects of the product. Give it 4 sessions of approximately 30 minutes each. You come in with only an idea, and you leave with your ideal customer profile (ICP), your jobs to be done, your competitors, your positioning and your brand identity, written into your project where every later AI session reads them first.
+
+I believe specialized humans can make it much better, but that is not always an option for solo projects.
 
 ## Start
 
