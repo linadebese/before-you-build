@@ -70,11 +70,10 @@ def figure(name, title_block, k):
     return '\n'.join(out)
 
 
-wide_title = ('<text class="kick" x="120" y="112">THE FOUNDATION · SIX STEPS · 90 MINUTES OF TALKING</text>'
-              '<text class="ttl" x="112" y="240">Before</text><text class="ttl" x="112" y="358">you build</text>')
-tall_title = ('<text class="kick" x="108" y="150">THE FOUNDATION · SIX STEPS · 90 MINUTES</text>'
-              '<text class="ttl" x="100" y="300">Before</text><text class="ttl" x="100" y="436">you build</text>'
-              '<text class="sub" x="108" y="508">Six decisions to make before the first screen.</text>')
+wide_title = ('<text class="sub" x="120" y="118">Six decisions to make before the first screen.</text>'
+              '<text class="ttl" x="112" y="246">Before</text><text class="ttl" x="112" y="364">you build</text>')
+tall_title = ('<text class="ttl" x="100" y="262">Before</text><text class="ttl" x="100" y="398">you build</text>'
+              '<text class="sub" x="108" y="470">Six decisions to make before the first screen.</text>')
 
 html = open(os.path.join(HERE, 'page.template.html')).read()
 html = html.replace('<!--ROUTE_WIDE-->', figure('wide', wide_title, 1.0))
