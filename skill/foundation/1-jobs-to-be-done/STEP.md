@@ -6,8 +6,8 @@
 
 ## Ask, one at a time
 
-1. "Think of one real person who has this problem. It can be you. What were they trying to get done the last time it happened?"
-2. "What changed just before that, to make it matter that day?"
+1. "Think of one real person who has this problem. It can be you. What is the person trying to achieve?"
+2. "What happened? When did they realize they had the problem?"
 3. "What did they do about it?"
 4. "How often does this happen to one person?"
 5. "What will people expect your product to do that you are not going to do?"
